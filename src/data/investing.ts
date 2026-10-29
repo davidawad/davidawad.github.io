@@ -171,6 +171,8 @@ export const advisories: Investment[] = [
   { name: "Tektonik Ventures", href: "https://www.linkedin.com/company/tektonikventures/home/" },
   // Iron Key: web3 venture group (VentureDAO angel network); David is a member. href is its public Notion page (200 on 2026-10-29).
   { name: "Iron Key", href: "https://iron-key.notion.site/Iron-Key-Ventures-132576345e3a46d2997a37cb5b5cfd76" },
+  // GoingVC (GVC): David is a Principal. Listed here beside the other venture groups; href is its public site.
+  { name: "GoingVC (GVC)", href: "https://www.goingvc.com/" },
 ];
 
 /**
