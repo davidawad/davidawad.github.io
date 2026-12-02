@@ -1,7 +1,7 @@
 // Reader-usage analytics (davidaw_ad-o6u): how people read and move through
-// the site, sent as GA4 events through the gtag that astro-google-analytics
-// loads. No text content, names or emails are sent; only paths, buckets and
-// counts. Survives ClientRouter navigations: document-level listeners are
+// the site, sent as GA4 events through the Google tag that the GTM container
+// (GTM-TWK55WQG) loads. No text content, names or emails are sent; only
+// paths, buckets and counts. Survives ClientRouter navigations: document-level listeners are
 // bound once, per-page state resets on astro:page-load.
 
 import {
@@ -26,8 +26,8 @@ declare global {
   }
 }
 
-// astro-google-analytics keeps its gtag function private, so push to the same
-// dataLayer the way gtag does (gtag.js only reads Arguments objects).
+// The Google tag lives inside GTM, so there is no global gtag(); push to the
+// shared dataLayer the way gtag does (gtag.js only reads Arguments objects).
 function gtag(..._args: unknown[]): void {
   // eslint-disable-next-line prefer-rest-params
   (window.dataLayer = window.dataLayer || []).push(arguments);

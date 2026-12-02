@@ -39,7 +39,6 @@
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.1.18",
     "astro": "^5.16.6",
-    "astro-google-analytics": "^1.0.3",
     "caniuse-lite": "^1.0.30001754",
     "dayjs": "^1.11.19",
     "fuse.js": "^7.1.0",

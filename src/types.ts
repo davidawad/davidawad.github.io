@@ -16,6 +16,8 @@ export type Site = {
   lang?: string;
   dir?: "ltr" | "rtl" | "auto";
   timezone?: string;
+  /** Google Tag Manager web container id (GTM-XXXXXXX); omit to load no analytics. */
+  gtmId?: string;
 };
 
 export type SocialObjects = {

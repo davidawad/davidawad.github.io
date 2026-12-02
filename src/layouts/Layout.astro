@@ -1,6 +1,6 @@
 ---
 import { ClientRouter } from "astro:transitions";
-import { GoogleAnalytics } from "astro-google-analytics";
+import GoogleTagManager from "@components/GoogleTagManager.astro";
 import { SITE } from "@config";
 import FloatingEquations from "@components/FloatingEquations.astro";
 import "@styles/global.css";
@@ -199,9 +199,10 @@ const socialImageURL = new URL(
       })();
     </script>
 
-    <GoogleAnalytics id="G-B29WM3F6QJ" />
+    <GoogleTagManager part="head" />
   </head>
   <body>
+    <GoogleTagManager part="body" />
     <FloatingEquations />
     <slot />
     <script src="../scripts/theme.ts"></script>
