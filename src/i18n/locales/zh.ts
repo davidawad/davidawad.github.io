@@ -46,6 +46,7 @@ const ZHLocale: I18nStrings = {
   "navigation.prevPost": "上一篇",
   pageNotFound: "页面未找到",
   notFound: "未找到",
+  "footer.privacy": "隐私",
   "footer.text": "版权所有 © {year} | 保留所有权利",
   "date.published": "发布于",
   "date.updated": "更新于",

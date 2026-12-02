@@ -5,6 +5,7 @@
  * landing pages so the markup, animations and styles cannot drift; each
  * page passes its own copy via `labels`.
  */
+import { lawFirmUrl } from "@/utils/lawFirmLink";
 interface CtaCopy { label: string; text: string }
 interface Props {
   dir?: "rtl";
@@ -50,7 +51,7 @@ const tickers = [
 
 <ul class="cta-grid mt-6 grid gap-3 sm:grid-cols-3" aria-label={labels.aria} dir={dir}>
   <li>
-    <a class="cta-card" href="https://awad.esq" target="_blank" rel="noopener noreferrer">
+    <a class="cta-card" href={lawFirmUrl("home-cta")} target="_blank" rel="noopener">
       <div class="cta-bg cta-tickers" aria-hidden="true">
         {[0, 1, 2].map(row => (
           <div class={`tick-row row-${row}`}>

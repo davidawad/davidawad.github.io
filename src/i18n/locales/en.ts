@@ -46,6 +46,7 @@ const ENLocale: I18nStrings = {
   "navigation.prevPost": "Previous Post",
   pageNotFound: "Page Not Found",
   notFound: "Not Found",
+  "footer.privacy": "Privacy",
   "footer.text": "Copyright © {year} | All rights reserved",
   "date.published": "Published",
   "date.updated": "Updated",

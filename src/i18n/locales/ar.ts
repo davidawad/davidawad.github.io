@@ -46,6 +46,7 @@ const ARLocale: I18nStrings = {
   "navigation.prevPost": "المقالة السابقة",
   pageNotFound: "هذه الصفحة غير موجودة",
   notFound: "غير موجود",
+  "footer.privacy": "الخصوصية",
   "footer.text": "حقوق الطبع والنشر © {year} | جميع الحقوق محفوظة",
   "date.published": "نشر فى",
   "date.updated": "تم التحديث فى",

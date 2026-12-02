@@ -66,6 +66,7 @@ export interface I18nStrings {
 
   // Footer
   "footer.text": string;
+  "footer.privacy": string;
 
   // Dates
   "date.published": string;
