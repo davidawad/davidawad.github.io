@@ -17,7 +17,7 @@ interface Props {
 const { code, message, mainClass = "" } = Astro.props;
 ---
 
-<Layout title={`${code} ${message} | ${SITE.title}`}>
+<Layout title={`${code} ${message} | ${SITE.title}`} noindex>
   <Header />
 
   <main id="main-content" class={`app-layout pb-16 pt-6 ${mainClass}`.trim()}>

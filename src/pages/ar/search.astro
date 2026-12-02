@@ -10,7 +10,7 @@ import { translateFor } from "@/i18n/utils";
 const t = translateFor("ar");
 ---
 
-<Layout title={`${t("search")} | ${SITE.title}`}>
+<Layout title={`${t("search")} | ${SITE.title}`} noindex>
   <Header />
   <Main pageTitle={t("search")} pageDesc={t("search.desc")}>
     <div id="pagefind-search" transition:persist></div>

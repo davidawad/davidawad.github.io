@@ -1,6 +1,8 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "investing"
+# Superseded by /investing/ (the redesign); kept reachable, not indexed.
+noindex: true
 ---
 
 > This page relates to my work on investing in [private startup companies](https://www.investopedia.com/terms/v/venturecapital.asp).

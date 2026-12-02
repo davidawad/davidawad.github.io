@@ -2,6 +2,10 @@
 import { ClientRouter } from "astro:transitions";
 import GoogleTagManager from "@components/GoogleTagManager.astro";
 import { SITE } from "@config";
+import { SUPPORTED_LOCALES, DEFAULT_LOCALE, LOCALES_TO_LANG } from "@/i18n/config";
+import { stripBaseAndLocale } from "@/i18n/utils";
+import { computeLocaleAlternates } from "@utils/computeLocaleUrls";
+import { getPostSlugsByLocale, localizedRoutes } from "@utils/localeContext";
 import FloatingEquations from "@components/FloatingEquations.astro";
 import "@styles/global.css";
 // Loaded non-blocking below (media=print swap trick): katex.min.css is only
@@ -59,6 +63,8 @@ export interface Props {
   /** Relative or absolute URL to the LLM-friendly /llms.txt version of this page.
    *  When provided, a <link rel="alternate"> tag is emitted for discoverability. */
   llmUrl?: string;
+  /** Keep this page out of search results (error pages, search, superseded pages). */
+  noindex?: boolean;
 }
 
 const {
@@ -71,7 +77,39 @@ const {
   modDatetime,
   scrollSmooth = false,
   llmUrl,
+  noindex = false,
 } = Astro.props;
+
+// hreflang alternates: only the locales that really have this page, as
+// absolute trailing-slash URLs (the form GitHub Pages serves without a 301).
+const currentLocale = Astro.currentLocale ?? DEFAULT_LOCALE;
+let hreflangs: { lang: string; href: string }[] = [];
+if (!noindex) {
+  let unLocalized = "/";
+  try {
+    unLocalized = stripBaseAndLocale(currentLocale, pathname);
+  } catch {
+    unLocalized = "/";
+  }
+  const alternates = computeLocaleAlternates(
+    unLocalized,
+    currentLocale,
+    await getPostSlugsByLocale(),
+    SUPPORTED_LOCALES,
+    localizedRoutes
+  );
+  const absolute = (path: string) =>
+    new URL(path.endsWith("/") ? path : `${path}/`, Astro.site).href;
+  const found = SUPPORTED_LOCALES.filter(l => alternates[l]).map(l => ({
+    lang: LOCALES_TO_LANG[l],
+    href: absolute(alternates[l]!),
+  }));
+  if (found.length > 1) {
+    hreflangs = found;
+    const def = alternates[DEFAULT_LOCALE];
+    if (def) hreflangs.push({ lang: "x-default", href: absolute(def) });
+  }
+}
 
 const socialImageURL = new URL(
   ogImage ? ogImage : SITE.ogImage,
@@ -86,6 +124,8 @@ const socialImageURL = new URL(
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonicalURL} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {hreflangs.map(h => <link rel="alternate" hreflang={h.lang} href={h.href} />)}
     <meta name="generator" content={Astro.generator} />
 
     <!-- Non-blocking KaTeX CSS: decorative (floating equations) or below-the-fold

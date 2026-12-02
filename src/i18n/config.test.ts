@@ -103,8 +103,8 @@ describe("LOCALES_TO_LANG", () => {
     });
   });
 
-  it("should map 'en' to 'en-EN'", () => {
-    expect(LOCALES_TO_LANG["en"]).toBe("en-EN");
+  it("should map 'en' to 'en'", () => {
+    expect(LOCALES_TO_LANG["en"]).toBe("en");
   });
 
   it("should map 'ar' to 'ar-EG'", () => {

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { computeLocaleUrls } from "@utils/computeLocaleUrls";
+import { computeLocaleUrls, computeLocaleAlternates } from "@utils/computeLocaleUrls";
 
 const LOCALES = ["en", "ar", "zh"];
 
@@ -114,5 +114,53 @@ describe("computeLocaleUrls — non-post pages", () => {
     expect(r.en).toBe("/investing");
     expect(r.ar).toBe("/ar/investing");
     expect(r.zh).toBe("/zh/investing");
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Routes that do not exist in every locale (tags, reading, privacy, ...)
+// ---------------------------------------------------------------------------
+
+describe("computeLocaleUrls — English-only routes", () => {
+  const routes = {
+    ar: new Set(["/", "/about", "/posts"]),
+    zh: new Set(["/", "/about", "/posts"]),
+  };
+
+  it("/tags/ai  →  AR and ZH fall back to their home pages", () => {
+    const r = computeLocaleUrls("/tags/ai/", "en", {}, LOCALES, routes);
+    expect(r.en).toBe("/tags/ai/");
+    expect(r.ar).toBe("/ar/");
+    expect(r.zh).toBe("/zh/");
+  });
+
+  it("/about/  →  translated about pages still resolve", () => {
+    const r = computeLocaleUrls("/about/", "en", {}, LOCALES, routes);
+    expect(r.ar).toBe("/ar/about/");
+  });
+
+  it("/posts/3  →  other locales go to their listing, not /ar/posts/3", () => {
+    const r = computeLocaleUrls("/posts/3", "en", ALL_THREE, LOCALES, routes);
+    expect(r.en).toBe("/posts/3");
+    expect(r.ar).toBe("/ar/posts");
+  });
+});
+
+describe("computeLocaleAlternates", () => {
+  const routes = { ar: new Set(["/", "/about"]), zh: new Set(["/"]) };
+
+  it("only lists locales that have the page", () => {
+    const r = computeLocaleAlternates("/about", "en", {}, LOCALES, routes);
+    expect(r).toEqual({ en: "/about", ar: "/ar/about", zh: null });
+  });
+
+  it("maps AR post slugs", () => {
+    const r = computeLocaleAlternates("/posts/fight-tickets", "en", EN_AR_ONLY, LOCALES);
+    expect(r).toEqual({ en: "/posts/fight-tickets", ar: "/ar/posts/fight-tickets-ar", zh: null });
+  });
+
+  it("does not pair pagination pages", () => {
+    const r = computeLocaleAlternates("/posts/2", "ar", ALL_THREE, LOCALES);
+    expect(r).toEqual({ en: null, ar: "/ar/posts/2", zh: null });
   });
 });

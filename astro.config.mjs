@@ -10,6 +10,7 @@ import remarkCollapse from "remark-collapse";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import sitemap from "@astrojs/sitemap";
+import seoLinks from "./integrations/seoLinks.mjs";
 import {
   transformerNotationDiff,
   transformerNotationHighlight,
@@ -46,12 +47,17 @@ export default defineConfig({
     react(),
     mdx(),
     sitemap({
-      filter: page => SITE.showArchives || !page.endsWith("/archives"),
+      // Only canonical, indexable pages: the noindexed error, search and
+      // superseded pages stay out (see the `noindex` Layout prop).
+      filter: page =>
+        (SITE.showArchives || !page.endsWith("/archives")) &&
+        !/\/(418|404|500|search|investing-old)\/$/.test(page),
       i18n: {
         defaultLocale: DEFAULT_LOCALE,
         locales: LOCALES_TO_LANG,
       },
     }),
+    seoLinks(),
   ],
   markdown: {
     remarkPlugins: [

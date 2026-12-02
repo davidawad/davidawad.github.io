@@ -18,7 +18,7 @@ export const localeToProfile = {
   en: {
     name: "English",
     messages: ENLocale,
-    langTag: "en-EN",
+    langTag: "en",
     direction: "ltr",
     googleFontName: "IBM+Plex+Mono",
     default: true,

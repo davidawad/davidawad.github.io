@@ -2,7 +2,8 @@
 import { getPostsByLocale } from "@utils/posts";
 import { SUPPORTED_LOCALES, type LocaleKey } from "@/i18n/config";
 import { stripBaseAndLocale, getLocaleInfo } from "@/i18n/utils";
-import { getTranslationUrl, computePostSlug } from "@utils/getTranslationUrl";
+import { getTranslationUrl } from "@utils/getTranslationUrl";
+import { getPostSlugsByLocale, localizedRoutes } from "@utils/localeContext";
 import { computeLocaleUrls } from "@utils/computeLocaleUrls";
 
 const { pathname } = Astro.url;
@@ -25,17 +26,20 @@ if (isTwoLocales) {
   newPath = getTranslationUrl(pathname, currentLocale as "en" | "ar", enPosts, arPosts);
 }
 
-// For multi-locale dropdown: build slug-aware per-locale URLs.
+// For multi-locale dropdown: build slug-aware per-locale URLs. A page that
+// has no version in a locale (tags, reading, privacy, ...) links to that
+// locale's home page instead of a URL that 404s.
 const localeUrls: Record<string, string> = {};
 if (!isTwoLocales) {
-  const postSlugsByLocale: Record<string, Set<string>> = {};
-  for (const locale of SUPPORTED_LOCALES) {
-    const posts = await getPostsByLocale(locale);
-    postSlugsByLocale[locale] = new Set(posts.map(p => computePostSlug(p)));
-  }
   Object.assign(
     localeUrls,
-    computeLocaleUrls(unLocalizedPathname, currentLocale, postSlugsByLocale, SUPPORTED_LOCALES)
+    computeLocaleUrls(
+      unLocalizedPathname,
+      currentLocale,
+      await getPostSlugsByLocale(),
+      SUPPORTED_LOCALES,
+      localizedRoutes
+    )
   );
 }
 ---

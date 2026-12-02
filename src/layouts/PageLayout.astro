@@ -13,6 +13,8 @@ export interface Props {
      *  Set this in the markdown frontmatter of any page that has an llms.txt endpoint.
      *  Example:  llmUrl: /about/llms.txt */
     llmUrl?: string;
+    /** Keep the page out of search results and the sitemap. */
+    noindex?: boolean;
   };
 }
 
@@ -20,7 +22,7 @@ const { frontmatter } = Astro.props;
 const isRtl = Astro.url.pathname.startsWith("/ar");
 ---
 
-<Layout title={`${frontmatter.title} | ${SITE.title}`} llmUrl={frontmatter.llmUrl}>
+<Layout title={`${frontmatter.title} | ${SITE.title}`} llmUrl={frontmatter.llmUrl} noindex={frontmatter.noindex}>
   <Header />
   <Breadcrumbs />
   <main id="main-content" class:list={["app-layout pb-12", { "text-right": isRtl }]}>
