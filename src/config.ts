@@ -5,7 +5,7 @@ export const SITE: Site = {
   author: "David Awad",
   desc: "David Awad's personal blog site.",
   title: "David Awad",
-  ogImage: "davidawad-banner.jpg",
+  ogImage: "davidawad-banner.png",
   lightAndDarkMode: true,
   postPerPage: 3,
   showArchives: false,

@@ -65,5 +65,5 @@ This is the small but fun story of Fermat's last theorem, formally proven and pu
 
 ## Sources
 
-- Check out [Andrew Wiles's paper](http://scienzamedia.uniroma2.it/~eal/Wiles-Fermat.pdf) here.
+- Check out [Andrew Wiles's paper](https://web.archive.org/web/20260114064123/http://scienzamedia.uniroma2.it/~eal/Wiles-Fermat.pdf) here.
 - Wikipedia lol

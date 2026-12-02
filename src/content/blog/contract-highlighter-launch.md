@@ -58,7 +58,7 @@ By simplifying the identification and editing of contract variables, the Contrac
 
 #### Get Started Today
 
-Ready to take your contract editing to the next level? Download the **Contract Variable Highlighter** from the [Google Workspace Marketplace](link-to-add-on) and experience a more efficient way to work.
+Ready to take your contract editing to the next level? Download the **Contract Variable Highlighter** from the [Google Workspace Marketplace](https://workspace.google.com/marketplace) and experience a more efficient way to work.
 
 ---
 

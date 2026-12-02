@@ -29,7 +29,7 @@ description: "我们从基本法律框架对拜登行政命令的监管条款进
 
 当各级州、地方和联邦政府制定侵害基本权利的法规时，你可以起诉，理由是该法律违反了你受宪法保护的权利，因而违宪。此时（简化说明）法院会对该法律适用相应程度的合宪性审查。
 
-> 在技术层面，当有人"质疑某法律的合宪性"时，实际上是在起诉负责执法的政府官员（例如国务卿或环保局局长）。这基于"Ex parte Young"原则——参见 [*Ex Parte Young*, 209 U.S. 123 (1908)](https://casetext.com/case/gitlow-v-people-of-the-state-of-new-york)——该原则允许联邦法院对州政府官员发出禁令，以阻止违宪行为。
+> 在技术层面，当有人"质疑某法律的合宪性"时，实际上是在起诉负责执法的政府官员（例如国务卿或环保局局长）。这基于"Ex parte Young"原则——参见 [*Ex Parte Young*, 209 U.S. 123 (1908)](https://www.law.cornell.edu/supremecourt/text/209/123)——该原则允许联邦法院对州政府官员发出禁令，以阻止违宪行为。
 
 提起诉讼，不能只是假设性地声称（"我认为X违宪"）。你必须具备诉讼资格，即你是对案件结果具有利益关系的当事方，你已经受到或即将受到该法律执行的伤害。最后，你还须证明法院能够提供你所寻求的救济（宣告该法律违宪，或发出禁止执行的禁令）。
 
@@ -43,13 +43,13 @@ description: "我们从基本法律框架对拜登行政命令的监管条款进
 
 这就是人人皆知的第一修正案。言论自由。
 
-在实操层面，第一修正案通过第十四修正案的正当程序条款适用于各州，参见 [Gitlow v. New York, 268 U.S. 652 (1925)](https://casetext.com/case/gitlow-v-people-of-the-state-of-new-york)。
+在实操层面，第一修正案通过第十四修正案的正当程序条款适用于各州，参见 [Gitlow v. New York, 268 U.S. 652 (1925)](https://www.law.cornell.edu/supremecourt/text/268/652)。
 
 就我们的目的而言，法律上的关键在于：政府只能在有限范围内限制言论。当然存在诽谤、共谋犯罪等刑事行为，但大多数律师真正关注的只有两类：（1）时间、地点和方式限制；（2）内容限制。
 
 1. 时间、地点和方式限制，例如"只能在周二抗议"或"在此处举行抗议须事先申请许可证"。
     - 这类限制必须与内容无关、针对重大政府利益进行窄幅裁定，且须为受保护言论留有充分替代空间。
-2. 政府试图规范言论内容，通常被推定为违宪，并须接受严格审查。参见 [*Simon & Schuster, Inc. v. Members of the New York State Crime Victims Board*, 502 U.S. 105 (1991)](https://casetext.com/case/simon-schuster-v-crime-victims-bd?p=1&q=Simon%20%26%20Schuster,%20Inc.%20v.%20Members%20of%20the%20New%20York%20State%20Crime%20Victims%20Board,%20502%20U.S.%20105%20(1991)%0A&sort=relevance&type=case&ssr=false&scrollTo=true)
+2. 政府试图规范言论内容，通常被推定为违宪，并须接受严格审查。参见 [*Simon & Schuster, Inc. v. Members of the New York State Crime Victims Board*, 502 U.S. 105 (1991)](https://www.law.cornell.edu/supremecourt/text/502/105)
 
 最后补充一点：适用何种审查级别通常取决于法律所针对的群体类型。本文中，我们直接假设适用严格审查。
 
@@ -85,13 +85,13 @@ def fibonacci(n):
 
 我们应该把计算机代码理解为一本你可以下载到电脑上阅读的"自选冒险"书。就像那本书受言论保护一样，代码也是如此。以下是该领域若干关键案例的简要概述：
 
-1999年，第九巡回上诉法院裁定：源代码是受第一修正案保护的言论，政府禁止发布源代码的规定违宪。参见 [*Bernstein v. United States Dept. of Justice*, 176 F.3d 1132 (9th Cir. 1999)](https://casetext.com/case/bernstein-v-united-states-dept-of-justice?p=1&q=Bernstein%20v.%20Department%20of%20Justice&sort=relevance&type=case&ssr=false&scrollTo=true)。加密代码在教材语境下的地位在 [*Junger v. Daley*, 209 F.3d 481 (6th Cir. 2000)](https://casetext.com/case/junger-v-daley?p=1&q=Junger%20v.%20Daley:%0A%0A&sort=relevance&type=case&ssr=false&scrollTo=true) 中再次得到确认。以下是首席法官 Boyce F. Martin Jr. 在该案中代表多数意见所写：
+1999年，第九巡回上诉法院裁定：源代码是受第一修正案保护的言论，政府禁止发布源代码的规定违宪。参见 [*Bernstein v. United States Dept. of Justice*, 176 F.3d 1132 (9th Cir. 1999)](https://www.courtlistener.com/opinion/764117/bernstein-v-united-states-department-of-justice/)。加密代码在教材语境下的地位在 [*Junger v. Daley*, 209 F.3d 481 (6th Cir. 2000)](https://www.courtlistener.com/opinion/768337/peter-d-junger-v-william-daley-united-states-secretary-of-commerce/) 中再次得到确认。以下是首席法官 Boyce F. Martin Jr. 在该案中代表多数意见所写：
 
 > "Because computer source code is an expressive means for the exchange of information and ideas about computer programming, we hold that it is protected by the First Amendment." –Junger v. Daley, 209 F.3d 481, 485 (6th Cir. 2000)
 
 虽然 Martin 法官对技术的理解未必完全准确，但核心法律原则是正确的：发布源代码是交流信息的表达方式。
 
-2001年，第二巡回上诉法院承认计算机代码属于言论，即便在涉及 Eric Corley 发布DVD解密代码的案件中也不例外。参见 [*Universal City Studios, Inc. v. Corley*, 273 F.3d 429 (2d Cir. 2001)](https://casetext.com/case/universal-city-studios-inc-v-corley?p=1&q=Universal%20City%20Studios,%20Inc.%20v.%20Corley:%0A%0A&sort=relevance&type=case&ssr=false&scrollTo=true)。
+2001年，第二巡回上诉法院承认计算机代码属于言论，即便在涉及 Eric Corley 发布DVD解密代码的案件中也不例外。参见 [*Universal City Studios, Inc. v. Corley*, 273 F.3d 429 (2d Cir. 2001)](https://www.courtlistener.com/opinion/775783/universal-city-studios-inc-v-corley/)。
 
 最后值得一提的是苹果公司试图传票获取电子邮件记录以追查产品泄露信息来源的案件。被告援引第一修正案主张博主保护。法院在该案中明确承认数字通信是受保护言论的一种形式。参见 [EFF关于该案的精彩文章](https://www.eff.org/cases/apple-v-does)。更多言论管制失败的案例，可参阅[正义研究所商业言论胜诉案例博客](https://ij.org/case/?pillar=commercial-speech)。
 
@@ -99,13 +99,13 @@ def fibonacci(n):
 
 #### 你甚至可以出版关于如何制造武器的书籍和软件
 
-我此前写过：[即便是用于生产3D打印武器的计算机设计文件，通常也被视为言论](https://davidaw.ad/posts/05-05-3d-printed-weapons--explained/)。参见 [*Defense Distributed v. U.S. Dep't of State*, 838 F.3d 451 (5th Cir. 2016)](https://casetext.com/case/distributed-v-us-dept-of-state-1)。
+我此前写过：[即便是用于生产3D打印武器的计算机设计文件，通常也被视为言论](https://davidaw.ad/posts/05-05-3d-printed-weapons--explained/)。参见 [*Defense Distributed v. U.S. Dep't of State*, 838 F.3d 451 (5th Cir. 2016)](https://www.courtlistener.com/opinion/4258107/defense-distributed-v-united-states-department-of-state/)。
 
 该领域还有以下案例：
 
-美国政府曾试图阻止杂志《进步》发表一篇声称揭示氢弹"秘密"的文章。政府本会败诉，但因另有他人发布相同内容而使案件变得无实际意义。参见 [*United States v. Progressive, Inc.*, 467 F. Supp. 990 (W.D. Wis. 1979)](https://casetext.com/case/united-states-v-progressive-inc-2)。
+美国政府曾试图阻止杂志《进步》发表一篇声称揭示氢弹"秘密"的文章。政府本会败诉，但因另有他人发布相同内容而使案件变得无实际意义。参见 [*United States v. Progressive, Inc.*, 467 F. Supp. 990 (W.D. Wis. 1979)](https://www.courtlistener.com/opinion/1376343/united-states-v-progressive-inc/)。
 
-在 *United States v. Stevens* 案中，最高法院推翻了一项将特定动物虐待画面的商业制作、销售或持有入罪的联邦法律，理由是违反第一修正案。该裁决意味着政府限制出版——即便是令人不快或危险内容——须满足极高门槛。参见 [*U.S. v. Stevens*, 559 U.S. 460 (2010)](https://casetext.com/case/us-v-stevens-28)。
+在 *United States v. Stevens* 案中，最高法院推翻了一项将特定动物虐待画面的商业制作、销售或持有入罪的联邦法律，理由是违反第一修正案。该裁决意味着政府限制出版——即便是令人不快或危险内容——须满足极高门槛。参见 [*U.S. v. Stevens*, 559 U.S. 460 (2010)](https://www.law.cornell.edu/supremecourt/text/08-769)。
 
 > 顺带一提，我推荐《无政府主义食谱》——第一本挑战这一标准边界的书。（务必找1971年版，别找那个懦弱的修订版。）
 
@@ -160,7 +160,7 @@ def fibonacci(n):
 
 我认为模型权重是一种知识产权，权重本身的披露构成第五修正案意义上的征用。由于代码本身是全部知识产权之所在，强制披露代码是一种难以量化的征用行为。
 
-> 尽管我坚持软件属于言论，但在本情境中，仅要求通知信息，现实中并非征用，而只是一种规范形式——因为它并不干涉财产的所有权或主要用途。假设政府不将代码挪作经济用途，即便是我也必须承认，就现行法律而言，第五修正案的论点相对薄弱。如果政府援引国家安全利益，即便这不被视为规范，也可能被接受为重大政府利益。话虽如此，除前联邦国防雇员外，没有任何国家安全利益被认为比个人基本言论自由权利更具压倒性。参见 [*Snepp v. United States*, 444 U.S. 507 (1980)](https://casetext.com/case/snepp-v-united-states)。
+> 尽管我坚持软件属于言论，但在本情境中，仅要求通知信息，现实中并非征用，而只是一种规范形式——因为它并不干涉财产的所有权或主要用途。假设政府不将代码挪作经济用途，即便是我也必须承认，就现行法律而言，第五修正案的论点相对薄弱。如果政府援引国家安全利益，即便这不被视为规范，也可能被接受为重大政府利益。话虽如此，除前联邦国防雇员外，没有任何国家安全利益被认为比个人基本言论自由权利更具压倒性。参见 [*Snepp v. United States*, 444 U.S. 507 (1980)](https://www.law.cornell.edu/supremecourt/text/444/507)。
 
 §4.1(ii) 更进一步：
 

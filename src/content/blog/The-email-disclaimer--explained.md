@@ -223,11 +223,11 @@ Thanks for reading!
 
 ### References:
 
-- [“Spare us the yadda-yadda”, The Economist, 9 April 2011](http://www.economist.com/node/18529895)
+- [“Spare us the yadda-yadda”, The Economist, 9 April 2011](https://web.archive.org/web/20110412195204/http://www.economist.com/node/18529895)
 
 - [“The Legal Effect of Boilerplate Email Disclaimers”, RHLaw, 26 March, 2012](http://www.rhlaw.com/blog/legal-effect-of-boilerplate-email-disclaimers/)
 
-- [“Romero v. Romero.” Court of Appeal, fourth appellate district division one state of California, D054548, 14 November 2011](https://casetext.com/case/romero-v-romero-26)
+- [“Romero v. Romero.” Court of Appeal, fourth appellate district division one state of California, D054548, 14 November 2011](https://web.archive.org/web/20241003203249/https://casetext.com/case/romero-v-romero-26)
 
 ---
 

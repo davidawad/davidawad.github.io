@@ -29,7 +29,7 @@ The Constitution of the United States takes a philosophical perspective of *nega
 
 When various state, local and federal governments create statutes that infringe on fundamental rights, you should sue them on the grounds that the law violates your constitutionally protected rights and is therefore unconstitutional. At which point (for simplicity here) the court applies a level of constitutional scrutiny to the law.
 
-> Now, as a technical matter, when someone "challenges the constitutionality of a law", they are actually suing the government official responsible for enforcing the law (the secretary of state or head of the EPA for example). This is based on a legal principle known as "Ex parte Young," (See [*Ex Parte Young*, 209 U.S. 123 (1908)](https://casetext.com/case/gitlow-v-people-of-the-state-of-new-york)) which allows for a federal court to issue an injunction against a state official to stop an unconstitutional action.
+> Now, as a technical matter, when someone "challenges the constitutionality of a law", they are actually suing the government official responsible for enforcing the law (the secretary of state or head of the EPA for example). This is based on a legal principle known as "Ex parte Young," (See [*Ex Parte Young*, 209 U.S. 123 (1908)](https://www.law.cornell.edu/supremecourt/text/209/123)) which allows for a federal court to issue an injunction against a state official to stop an unconstitutional action.
 
 In order to bring that suit, you can't just make a hypothetical claim ("I think X is unconstitutional"). You have to have standing, meaning you are a party with an interest in the outcome and that you are harmed, or will be imminently be harmed by the law's enforcement. Finally you have to show that the court can provide the relief you're seeking. (A declaration the law is unconstitutional or an injunction preventing them from enforcing that law).
 
@@ -43,13 +43,13 @@ Let's start with the Amendment itself then explain how it's been interpreted.
 
 This is the First Amendment that everyone essentially knows. Freedom of speech.
 
-As a logistical matter the First Amendment has been held as applicable to the states through the Due Process Clause of the Fourteenth Amendment, See [Gitlow v. New York, 268 U.S. 652 (1925)](https://casetext.com/case/gitlow-v-people-of-the-state-of-new-york)
+As a logistical matter the First Amendment has been held as applicable to the states through the Due Process Clause of the Fourteenth Amendment, See [Gitlow v. New York, 268 U.S. 652 (1925)](https://www.law.cornell.edu/supremecourt/text/268/652)
 
 For our purposes the information legally relevant here is that the government is able to restrict speech in limited ways. There's of course crimes like slander, conspiracy to commit a crime, etc. but there's really two types most lawyers are thinking about, (1) time, place, and manner restrictions and (2) content restrictions.
 
 1. Time place and manner restrictions are things like, "you can only protest during on Tuesdays" or "you have to get a permit to be able to hold a protest in this place".
     - These restrictions must be content-neutral, narrowly-tailored to meet the a compelling government interest, and leave ample alternatives for the protected speech.
-2. It is generally presumed unconstitutional for a government to attempt to regulate the content of speech and it is subject to strict scrutiny. See [*Simon & Schuster, Inc. v. Members of the New York State Crime Victims Board*, 502 U.S. 105 (1991)](https://casetext.com/case/simon-schuster-v-crime-victims-bd?p=1&q=Simon%20%26%20Schuster,%20Inc.%20v.%20Members%20of%20the%20New%20York%20State%20Crime%20Victims%20Board,%20502%20U.S.%20105%20(1991)%0A&sort=relevance&type=case&ssr=false&scrollTo=true)
+2. It is generally presumed unconstitutional for a government to attempt to regulate the content of speech and it is subject to strict scrutiny. See [*Simon & Schuster, Inc. v. Members of the New York State Crime Victims Board*, 502 U.S. 105 (1991)](https://www.law.cornell.edu/supremecourt/text/502/105)
 
 One last note on the nature of the scrutiny applied, typically the nature of the scrutiny applied is a function of the type of group that the law applies to, for the purposes of this article let's just assume that strict scrutiny would be used.
 
@@ -84,13 +84,13 @@ If the difference between these two seems obvious to you then I'd be happy to he
 
 We should think of computer code as a "choose your own adventure" book that you can download and read on your computer. Just like that book is protected speech, so is code. Here's a quick summary of some critical cases in this area;
 
-The Ninth Circuit Court of Appeals ruled in 1999 that source code was speech protected by the First Amendment, and that the government's regulations preventing its publication were unconstitutional. See [*Bernstein v. United States Dept. of Justice*, 176 F.3d 1132 (9th Cir. 1999)](https://casetext.com/case/bernstein-v-united-states-dept-of-justice?p=1&q=Bernstein%20v.%20Department%20of%20Justice&sort=relevance&type=case&ssr=false&scrollTo=true). The status of encryption code specifically was affirmed again in the textbook context in [*Junger v. Daley*, 209 F.3d 481 (6th Cir. 2000)](https://casetext.com/case/junger-v-daley?p=1&q=Junger%20v.%20Daley:%0A%0A&sort=relevance&type=case&ssr=false&scrollTo=true) Here's Chief Judge Boyce F. Martin, Jr. writing for the majority in that case:
+The Ninth Circuit Court of Appeals ruled in 1999 that source code was speech protected by the First Amendment, and that the government's regulations preventing its publication were unconstitutional. See [*Bernstein v. United States Dept. of Justice*, 176 F.3d 1132 (9th Cir. 1999)](https://www.courtlistener.com/opinion/764117/bernstein-v-united-states-department-of-justice/). The status of encryption code specifically was affirmed again in the textbook context in [*Junger v. Daley*, 209 F.3d 481 (6th Cir. 2000)](https://www.courtlistener.com/opinion/768337/peter-d-junger-v-william-daley-united-states-secretary-of-commerce/) Here's Chief Judge Boyce F. Martin, Jr. writing for the majority in that case:
 
 > "Because computer source code is an expressive means for the exchange of information and ideas about computer programming, we hold that it is protected by the First Amendment." –Junger v. Daley, 209 F.3d 481, 485 (6th Cir. 2000)
 
 While Judge Martin doesn't have the technology exactly right the core legal principle is sound. The publication of source code is an expressive means for the exchange of information.
 
-In 2001, the Second Circuit Court of Appeals acknowledged that computer code is speech, even in a case involving Eric Corley, who published code for decrypting DVD content. See [*Universal City Studios, Inc. v. Corley*, 273 F.3d 429 (2d Cir. 2001)](https://casetext.com/case/universal-city-studios-inc-v-corley?p=1&q=Universal%20City%20Studios,%20Inc.%20v.%20Corley:%0A%0A&sort=relevance&type=case&ssr=false&scrollTo=true)
+In 2001, the Second Circuit Court of Appeals acknowledged that computer code is speech, even in a case involving Eric Corley, who published code for decrypting DVD content. See [*Universal City Studios, Inc. v. Corley*, 273 F.3d 429 (2d Cir. 2001)](https://www.courtlistener.com/opinion/775783/universal-city-studios-inc-v-corley/)
 
 A final notable mention to a case where Apple tried to subpoena email records to find the sources of leaked information on a product. The defendants claimed blogger protection under the First Amendment. In that case the court specifically recognized digital communication as a form of protected speech. See [this great article on the case from the EFF](https://www.eff.org/cases/apple-v-does) For other instances of failed attempts to regulate speech, you can take a look at the [institute for justice's blog of commercial speech cases they've won](https://ij.org/case/?pillar=commercial-speech)
 
@@ -98,13 +98,13 @@ A final notable mention to a case where Apple tried to subpoena email records to
 
 #### You can even publish books and software on how to make weapons too
 
-I've written in the past about how [even the computer design files for producing 3D printable weapons is generally considered speech](https://davidaw.ad/posts/05-05-3d-printed-weapons--explained/). See; [*Defense Distributed v. U.S. Dep't of State*, 838 F.3d 451 (5th Cir. 2016)](https://casetext.com/case/distributed-v-us-dept-of-state-1)
+I've written in the past about how [even the computer design files for producing 3D printable weapons is generally considered speech](https://davidaw.ad/posts/05-05-3d-printed-weapons--explained/). See; [*Defense Distributed v. U.S. Dep't of State*, 838 F.3d 451 (5th Cir. 2016)](https://www.courtlistener.com/opinion/4258107/defense-distributed-v-united-states-department-of-state/)
 
 There are cases in this area as well;
 
-United States government's attempt to prevent the magazine "The Progressive" from publishing an article that purported to reveal the "secret" of the hydrogen bomb. The government would have lost this case but for it having been rendered moot with someone else publishing it.  See [*United States v. Progressive, Inc.*, 467 F. Supp. 990 (W.D. Wis. 1979)](https://casetext.com/case/united-states-v-progressive-inc-2)
+United States government's attempt to prevent the magazine "The Progressive" from publishing an article that purported to reveal the "secret" of the hydrogen bomb. The government would have lost this case but for it having been rendered moot with someone else publishing it.  See [*United States v. Progressive, Inc.*, 467 F. Supp. 990 (W.D. Wis. 1979)](https://www.courtlistener.com/opinion/1376343/united-states-v-progressive-inc/)
 
-In *United States v. Stevens*, the Supreme Court struck down a federal law aimed at criminalizing the commercial production, sale, or possession of certain depictions of animal cruelty, on the grounds that it was an unconstitutional violation of the First Amendment. The ruling implied a high bar for the government to restrict publication, even of distasteful or dangerous content. See [*U.S. v. Stevens*, 559 U.S. 460 (2010)](https://casetext.com/case/us-v-stevens-28)
+In *United States v. Stevens*, the Supreme Court struck down a federal law aimed at criminalizing the commercial production, sale, or possession of certain depictions of animal cruelty, on the grounds that it was an unconstitutional violation of the First Amendment. The ruling implied a high bar for the government to restrict publication, even of distasteful or dangerous content. See [*U.S. v. Stevens*, 559 U.S. 460 (2010)](https://www.law.cornell.edu/supremecourt/text/08-769)
 
 > As a side note on this topic, I recommend The Anarchist Cookbook, the first book to push the boundaries on this standard. (Make sure to get the 1971 version not the cowardly rewrite.)
 
@@ -157,7 +157,7 @@ For example, if AI was used in simply improving the color contrast in a photo, w
 
 I would argue that the model weights are a form of intellectual property and that the publication of the weights themselves is a taking under the Fifth Amendment. Because the code itself is the entire suite of intellectual property, that the disclosure of the code is a form taking that's hard to quantify.
 
-> While I do maintain that software is speech, in this instance the requirement of mere notification of information is realistically not a taking and only a form of regulation because it doesn't interfere with ownership or primaru use of said property. Assuming that the code is not appropriated for economic use by the government then Even I must admit as far as the law is concerned, the Fifth Amendment arguments are somewhat weak. If the government cited a national security interest in this respect, it could be received as a compelling government interest as well even if this weren't seen as a regulation. That said there is no national security interest that's considered more compelling than an individual's fundamental free speech rights except for former federal defense employees. See [*Snepp v. United States*, 444 U.S. 507 (1980)](https://casetext.com/case/snepp-v-united-states)
+> While I do maintain that software is speech, in this instance the requirement of mere notification of information is realistically not a taking and only a form of regulation because it doesn't interfere with ownership or primaru use of said property. Assuming that the code is not appropriated for economic use by the government then Even I must admit as far as the law is concerned, the Fifth Amendment arguments are somewhat weak. If the government cited a national security interest in this respect, it could be received as a compelling government interest as well even if this weren't seen as a regulation. That said there is no national security interest that's considered more compelling than an individual's fundamental free speech rights except for former federal defense employees. See [*Snepp v. United States*, 444 U.S. 507 (1980)](https://www.law.cornell.edu/supremecourt/text/444/507)
 
 §4.1(ii) goes further;
 

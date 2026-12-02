@@ -131,4 +131,4 @@ There’s plenty more to this process than what we’ve gone over here, but I ho
 
 - The bitcoin [source code](http://github.com/bitcoin/bitcoin)
 
-- [A more detailed post by Michael Nielsen](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)
+- [A more detailed post by Michael Nielsen](https://web.archive.org/web/20260825022616/https://michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)

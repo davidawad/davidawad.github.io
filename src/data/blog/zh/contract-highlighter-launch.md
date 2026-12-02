@@ -56,7 +56,7 @@ description: "推出一款 Google Workspace 插件，在 Google 文档中自动�
 
 #### 立即开始使用
 
-准备好把合同编辑提升到新水平了吗？从 [Google Workspace Marketplace](link-to-add-on) 下载 **Contract Variable Highlighter**，体验更高效的工作方式。
+准备好把合同编辑提升到新水平了吗？从 [Google Workspace Marketplace](https://workspace.google.com/marketplace) 下载 **Contract Variable Highlighter**，体验更高效的工作方式。
 
 ---
 

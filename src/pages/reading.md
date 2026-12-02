@@ -101,7 +101,7 @@ This course by UAlberta on Design Patterns is really helpful for understanding h
 ## Lawyering
 
 - Justice Curtis' Dissent in Dred Scott v. Sandford
-- [The majority opinion in Gideon v. Wainwright](https://casetext.com/case/gideon-v-wainwright)
+- [The majority opinion in Gideon v. Wainwright](https://www.law.cornell.edu/supremecourt/text/372/335)
 
 
 ## Physics

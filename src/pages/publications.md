@@ -57,26 +57,26 @@ If you're here looking for slides from one of my talks you can find all of those
 
 - [Tools of the trade for the software Journeyman (IEEE)](https://bit.ly/IEEE-talk)
 
-- [God's Image, Rights, and the Society](https://docs.google.com/presentation/d/1i66Al0AI63RZp7vehr__M966JixUlTI8dybADqNLFyw/edit?usp=sharing)
+- [God's Image, Rights, and the Society](https://web.archive.org/web/20211201221053/https://docs.google.com/presentation/d/1i66Al0AI63RZp7vehr__M966JixUlTI8dybADqNLFyw/edit?usp=sharing)
 
-- [Ontological Arguments, Philosophy, and the Church](https://docs.google.com/presentation/d/1fmgHU_HLTjzDJyZQy86O6B687RdJtiCIJifg23eRpRg/edit#slide=id.gc6f919934_0_0)
+- [Ontological Arguments, Philosophy, and the Church](https://web.archive.org/web/20211203121500/https://docs.google.com/presentation/d/1fmgHU_HLTjzDJyZQy86O6B687RdJtiCIJifg23eRpRg/edit#slide=id.gc6f919934_0_0)
 
-- [DevopsDaysSeattle 2018 : How to build company culture, For Profit or Not](https://docs.google.com/presentation/d/17zEYidnK-ZcyYU7VK3oy_OsBwYpHUDme_jKcyoqtcyA/edit?usp=sharing)
+- [DevopsDaysSeattle 2018 : How to build company culture, For Profit or Not](https://web.archive.org/web/20221129061111/https://docs.google.com/presentation/d/17zEYidnK-ZcyYU7VK3oy_OsBwYpHUDme_jKcyoqtcyA/edit?usp=sharing)
 
-- [Self-Driving Cars in a complex nutshell](https://docs.google.com/presentation/d/1bjuXfHMFx1Yig6ot-aYaviQJ6yfZIEpwJU78DG3fKSs/edit?usp=sharing)
+- [Self-Driving Cars in a complex nutshell](https://web.archive.org/web/20221202100114/https://docs.google.com/presentation/d/1bjuXfHMFx1Yig6ot-aYaviQJ6yfZIEpwJU78DG3fKSs/edit?usp=sharing)
 
 
-- [CUNY: How to get a job in tech](https://docs.google.com/presentation/d/1HV8--k0TwFt-pmc17Avi_YSrVr8nstkgqQJPgpWTDbQ/edit?usp=sharing)
+- [CUNY: How to get a job in tech](https://web.archive.org/web/20220129055738/https://docs.google.com/presentation/d/1HV8--k0TwFt-pmc17Avi_YSrVr8nstkgqQJPgpWTDbQ/edit?usp=sharing)
 
 - [An Introduction to Quantum Computing for Computer Scientists](https://drive.google.com/file/d/0B3IJtE7sYma-UUFfVU1iYzZWNk0/view?usp=sharing)
 
-- [Cool Stuff - TLS, Torrents, Bitcoin, and Docker explained.](https://docs.google.com/presentation/d/1Dx9x7HWpJIKb4AlYcRh1IqajAxdevdlNGnlDGt8uoZ8/edit#slide=id.g1909405bd6_0_160)
+- [Cool Stuff - TLS, Torrents, Bitcoin, and Docker explained.](https://web.archive.org/web/20220201043815/https://docs.google.com/presentation/d/1Dx9x7HWpJIKb4AlYcRh1IqajAxdevdlNGnlDGt8uoZ8/edit#slide=id.g1909405bd6_0_160)
 
-- [An Introduction to Modern Software Engineering](https://docs.google.com/presentation/d/1pfJzvmySYEfoV1mEbdyz6R48BTG6dYjmbG4fBIdZtqI/edit?usp=sharing)
+- [An Introduction to Modern Software Engineering](https://web.archive.org/web/20221202100231/https://docs.google.com/presentation/d/1pfJzvmySYEfoV1mEbdyz6R48BTG6dYjmbG4fBIdZtqI/edit?usp=sharing)
 
-- [Using Popular API with flask](https://docs.google.com/presentation/d/1CA0OMMJQ380farqSGNcG6AXAzUx9zfKj9BkvSqv_-zg/edit?usp=sharing)
+- [Using Popular API with flask](https://web.archive.org/web/20230326164719/https://docs.google.com/presentation/d/1CA0OMMJQ380farqSGNcG6AXAzUx9zfKj9BkvSqv_-zg/edit?usp=sharing)
 
-- [Insightwitter demo for HackNY](https://docs.google.com/presentation/d/1K7Mck1of_aAQGFAuaJ3npWOlHzWGxbzGPSyIZHL9uCg/edit?usp=sharing)
+- [Insightwitter demo for HackNY](https://web.archive.org/web/20220125002048/https://docs.google.com/presentation/d/1K7Mck1of_aAQGFAuaJ3npWOlHzWGxbzGPSyIZHL9uCg/edit?usp=sharing)
 
 ---
 
@@ -268,7 +268,7 @@ You can see more on that [here](https://github.com/TechForJustice/project-ideas/
 
 I was recently at DevOpsDays Seattle to give a talk on building company culture.
 
-You can find my talk here, and the slides are [here](https://docs.google.com/presentation/d/17zEYidnK-ZcyYU7VK3oy_OsBwYpHUDme_jKcyoqtcyA/edit?usp=sharing).
+You can find my talk here, and the slides are [here](https://web.archive.org/web/20221129061111/https://docs.google.com/presentation/d/17zEYidnK-ZcyYU7VK3oy_OsBwYpHUDme_jKcyoqtcyA/edit?usp=sharing).
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/A2rJuSwxHVM?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 

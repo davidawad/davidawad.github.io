@@ -10,6 +10,7 @@ import BackButton from "@components/BackButton.astro";
 import BackToTopButton from "@components/BackToTopButton.astro";
 import ShareLinks from "@components/ShareLinks.astro";
 import { slugifyStr } from "@utils/slugify";
+import { excerpt } from "@utils/excerpt";
 import slugify from "@utils/slugify";
 import IconChevronLeft from "@/assets/icons/IconChevronLeft.svg";
 import IconChevronRight from "@/assets/icons/IconChevronRight.svg";
@@ -27,6 +28,10 @@ const { post, posts = [] } = Astro.props;
 const { title, author, description, ogImage, pubDatetime, tags } = post.data;
 
 const { Content } = await render(post);
+
+// Head-only: an empty frontmatter description falls back to the post's own
+// opening paragraph for <meta name="description"> (cards are unaffected).
+const metaDescription = description?.trim() || excerpt(post.body);
 
 const ogUrl = new URL(ogImage ? ogImage : `${title}.png`, Astro.url.origin).href;
 
@@ -49,7 +54,7 @@ const nextPost =
 <Layout
   title={`${title} | David Awad`}
   author={author}
-  description={description}
+  description={metaDescription}
   ogImage={ogUrl}
   pubDatetime={pubDatetime}
   scrollSmooth={true}

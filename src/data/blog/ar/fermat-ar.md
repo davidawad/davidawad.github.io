@@ -54,5 +54,5 @@ description: ""
 
 ## المصادر
 
-- تحقق من [ورقة Andrew Wiles](http://scienzamedia.uniroma2.it/~eal/Wiles-Fermat.pdf) هنا.
+- تحقق من [ورقة Andrew Wiles](https://web.archive.org/web/20260114064123/http://scienzamedia.uniroma2.it/~eal/Wiles-Fermat.pdf) هنا.
 - Wikipedia lol
