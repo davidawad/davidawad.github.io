@@ -8,6 +8,7 @@
  */
 
 const MAX = 155;
+const MIN = 110;
 
 /** Markdown/HTML paragraph to plain text. */
 export function plainText(md: string): string {
@@ -49,9 +50,17 @@ export function excerpt(body: string | undefined, max = MAX): string {
     .split(/\n\s*\n/)
     .map(p => p.trim())
     .filter(isProse);
-  const plain = paras.filter(p => !p.startsWith(">"));
-  const pick = [...plain, ...paras]
-    .map(plainText)
-    .find(t => t.length >= 40);
-  return pick ? clip(pick, max) : "";
+  const plain = paras.filter(p => !p.startsWith(">")).map(plainText);
+  const pool = plain.some(t => t.length >= 40) ? plain : paras.map(plainText);
+  const start = pool.findIndex(t => t.length >= 40);
+  if (start < 0) return "";
+  // A short opening line runs on into the next paragraphs (still the post's
+  // own words) until the snippet is long enough to be useful.
+  let text = pool[start];
+  for (const next of pool.slice(start + 1)) {
+    if (text.length >= MIN) break;
+    const sep = /[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]$/.test(text) ? "" : " ";
+    text = `${text}${sep}${next}`;
+  }
+  return clip(text, max);
 }
