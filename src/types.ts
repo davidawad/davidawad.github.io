@@ -18,6 +18,8 @@ export type Site = {
   timezone?: string;
   /** Google Tag Manager web container id (GTM-XXXXXXX); omit to load no analytics. */
   gtmId?: string;
+  /** GA4 measurement id the GTM Google tag loads; usage.ts events are sent to it. */
+  gaMeasurementId?: string;
 };
 
 export type SocialObjects = {

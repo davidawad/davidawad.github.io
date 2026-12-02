@@ -16,6 +16,7 @@ import {
   vitalRating,
   wordBucket,
 } from "@utils/usage";
+import { SITE } from "@config";
 
 type Params = Record<string, string | number | boolean | undefined>;
 
@@ -33,8 +34,15 @@ function gtag(..._args: unknown[]): void {
   (window.dataLayer = window.dataLayer || []).push(arguments);
 }
 
+// send_to is required: a Google tag loaded by GTM does not join gtag's
+// default target group, so an event without send_to is silently dropped.
 function send(name: string, params: Params = {}): void {
-  gtag("event", name, { ...pageParams(), ...params });
+  if (!SITE.gaMeasurementId) return;
+  gtag("event", name, {
+    ...pageParams(),
+    ...params,
+    send_to: SITE.gaMeasurementId,
+  });
 }
 
 interface PageState {

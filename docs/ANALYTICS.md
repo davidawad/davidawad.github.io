@@ -26,7 +26,11 @@ container, so measurement changes need no deploy.
 - `src/scripts/usage.ts` sends the reader events (`read_progress`,
   `read_time`, `read_complete`, `link_click`, `tag_click`, `theme_change`,
   `text_copy`, `search`, `web_vital`, `error_page`) as `gtag("event", ...)`
-  commands on `window.dataLayer`; the container's Google tag processes them.
+  commands on `window.dataLayer` with `send_to: SITE.gaMeasurementId`. The
+  `send_to` is required: a Google tag loaded by GTM does not join gtag's
+  default group, so an event without it is dropped (verified 2026-12-02).
+  The old hard-coded snippet also sent two `page_view`s per ClientRouter
+  navigation; the GTM setup sends one.
 - The same build is served at davidaw.ad (GitHub Pages, `bin/deploy`),
   davidawad.com and davidawad.gitlab.io (GitLab Pages, `.gitlab-ci.yml`). All
   three report to the same stream; canonical URLs point at davidaw.ad.

@@ -3,8 +3,8 @@
  * Google Tag Manager loader (container GTM-TWK55WQG in the Awad LLC GTM
  * account). The GA4 Google tag (G-B29WM3F6QJ, property 267413742) and every
  * other tag live in the container, not here; see docs/ANALYTICS.md.
- * src/scripts/usage.ts keeps pushing gtag("event", ...) commands onto the same
- * dataLayer, which the container's Google tag processes.
+ * src/scripts/usage.ts pushes gtag("event", ...) commands onto the same
+ * dataLayer with send_to set to SITE.gaMeasurementId (required under GTM).
  * Renders nothing in `astro dev`, so local work never pollutes GA4.
  */
 import { SITE } from "@config";

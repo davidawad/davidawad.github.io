@@ -20,6 +20,7 @@ export const SITE: Site = {
   timezone: "America/New_York",
   // GTM container "davidaw.ad" (account Awad LLC); loads GA4 G-B29WM3F6QJ.
   gtmId: "GTM-TWK55WQG",
+  gaMeasurementId: "G-B29WM3F6QJ",
 };
 
 export const LOCALE = ["en-EN", "ar-EG"];
