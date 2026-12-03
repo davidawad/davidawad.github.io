@@ -5,10 +5,26 @@
 **Site:** https://davidaw.ad
 **Author:** David Awad
 
+## About David
+
+David Awad is an attorney, investor and engineer focused on semiconductors, compute infrastructure, blockchain, AI and cybersecurity (professional bio on the About page).
+
+- Principal at [GoingVC](https://www.goingvc.com/): sourcing promising startup deals and consulting with startups regularly, performing due diligence, and working those deals towards investment.
+- Technical audits for private equity and venture capital with [Luminance](https://luminance.capital); investing in funds and startups at the [Dubai Future District Fund](https://dfdf.vc).
+- Teaching Assistant in Graduate Information Security at Georgia Tech ([CS 6035](https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security)).
+- Developer Evangelist and Blockchain Venture Startup Mentor at [R3](https://R3.com); Co-Founder of [Archangel Raphael's Mission](https://arm.gives).
+- Education: Master's of Science in Computer Science, Georgia Tech; Bachelor's of Science in Computer Science and Physics, Rutgers University.
+
+## Law practice
+
+- [Awad Law P.C.](https://awad.esq/) — David's law firm site. See its own [llms.txt](https://awad.esq/llms.txt).
+- [Book a consultation](https://awad.esq/consult/) — Booking page for Awad Law P.C.
+- [Schedule of Fees](https://awad.esq/products/) — Awad Law P.C. fee schedule.
+
 ## Important Pages
 
 - [Home](https://davidaw.ad/) — Site root. Recent posts and author introduction. [llms.txt](https://davidaw.ad/llms.txt)
-- [About](https://davidaw.ad/about) — Biography, professional background, personality profiles. [llms.txt](https://davidaw.ad/about/llms.txt)
+- [About](https://davidaw.ad/about) — Biography, professional bio, personality profiles. [llms.txt](https://davidaw.ad/about/llms.txt)
 - [All Posts](https://davidaw.ad/posts) — Full post archive. [llms.txt](https://davidaw.ad/posts/llms.txt)
 - [Engineering](https://davidaw.ad/engineering) — Engineering work and projects. [llms.txt](https://davidaw.ad/engineering/llms.txt)
 - [Investing](https://davidaw.ad/investing) — Investing philosophy and portfolio. [llms.txt](https://davidaw.ad/investing/llms.txt)
@@ -58,4 +74,3 @@
 
 ---
 
-*This file is auto-generated. Append `/llms.txt` to any page URL on this site to get its LLM-friendly version.*
