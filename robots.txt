@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# Cloudflare email obfuscation rewrites mailto: links to /cdn-cgi/l/email-protection,
+# which 404s for crawlers. Keep crawlers out of Cloudflare internals.
+Disallow: /cdn-cgi/
+
+Sitemap: https://davidaw.ad/sitemap-index.xml
