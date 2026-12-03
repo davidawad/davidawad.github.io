@@ -36,6 +36,36 @@ export async function GET() {
   lines.push(`**Author:** ${SITE.author}`);
   lines.push("");
 
+  // ----- About (facts from /about and /engineering) -----
+  lines.push("## About David");
+  lines.push("");
+  lines.push(
+    "David Awad is an attorney, investor and engineer focused on semiconductors, compute infrastructure, blockchain, AI and cybersecurity (professional bio on the About page)."
+  );
+  lines.push("");
+  lines.push(
+    "- Principal at [GoingVC](https://www.goingvc.com/): sourcing promising startup deals and consulting with startups regularly, performing due diligence, and working those deals towards investment."
+  );
+  lines.push(
+    "- Technical audits for private equity and venture capital with [Luminance](https://luminance.capital); investing in funds and startups at the [Dubai Future District Fund](https://dfdf.vc)."
+  );
+  lines.push(
+    "- Teaching Assistant in Graduate Information Security at Georgia Tech ([CS 6035](https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security))."
+  );
+  lines.push(
+    "- Developer Evangelist and Blockchain Venture Startup Mentor at [R3](https://R3.com); Co-Founder of [Archangel Raphael's Mission](https://arm.gives)."
+  );
+  lines.push(
+    "- Education: Master's of Science in Computer Science, Georgia Tech; Bachelor's of Science in Computer Science and Physics, Rutgers University."
+  );
+  lines.push("");
+  lines.push("## Law practice");
+  lines.push("");
+  lines.push(`- [Awad Law P.C.](https://awad.esq/) — David's law firm site. See its own [llms.txt](https://awad.esq/llms.txt).`);
+  lines.push(`- [Book a consultation](https://awad.esq/consult/) — Booking page for Awad Law P.C.`);
+  lines.push(`- [Schedule of Fees](https://awad.esq/products/) — Awad Law P.C. fee schedule.`);
+  lines.push("");
+
   // ----- Important pages -----
   lines.push("## Important Pages");
   lines.push("");
@@ -43,7 +73,7 @@ export async function GET() {
     `- [Home](${SITE.website}/) — Site root. Recent posts and author introduction. [llms.txt](${SITE.website}/llms.txt)`
   );
   lines.push(
-    `- [About](${SITE.website}/about) — Biography, professional background, personality profiles. [llms.txt](${SITE.website}/about/llms.txt)`
+    `- [About](${SITE.website}/about) — Biography, professional bio, personality profiles. [llms.txt](${SITE.website}/about/llms.txt)`
   );
   lines.push(
     `- [All Posts](${SITE.website}/posts) — Full post archive. [llms.txt](${SITE.website}/posts/llms.txt)`
