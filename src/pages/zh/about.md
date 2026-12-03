@@ -40,7 +40,7 @@ David Awad 是一位专注于半导体、计算基础设施、区块链、人工
 
 他是 R3（https://R3.com）的开发者布道师和区块链创业导师，也是 Archangel Raphael's Mission（https://arm.gives）的联合创始人。
 
-他为 GoingVC（https://www.goingvc.com/）挖掘有潜力的初创项目，定期提供咨询，进行尽职调查，推动这些项目走向投资。他还担任佐治亚理工学院研究生信息安全课程的助教（CS 6035：https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security）。
+他是 GoingVC（https://www.goingvc.com/）的合伙人（Principal），挖掘有潜力的初创项目，定期为初创企业提供咨询，进行尽职调查，推动这些项目走向投资。他还担任佐治亚理工学院研究生信息安全课程的助教（CS 6035：https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security）。
 
 他曾多次出现在各大媒体，就媒体和网络安全话题发表见解，荣获 Rutgers 30 Under 30 称号，并作为最早发现2016年 FCC 公众评论期间水军刷评现象的人之一接受了 NPR 采访。
 
