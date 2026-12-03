@@ -40,7 +40,7 @@ David Awad محامٍ ومستثمر ومهندس متخصص في أشباه ا�
 
 عمل في منصب Developer Evangelist ومُرشداً لمشاريع البلوكتشين الناشئة في R3 (<https://R3.com>)، وهو أيضاً أحد المؤسسين المشاركين لـ Archangel Raphael's Mission (<https://arm.gives>).
 
-يبحث عن صفقات الشركات الناشئة الواعدة لـ Principium Ventures (<https://angel.co/company/principium-ventures>)، ويُقدّم الاستشارات بانتظام، ويُجري العناية الواجبة، ويعمل على إيصال تلك الصفقات إلى الاستثمار. كما يعمل مساعداً تدريسياً في مادة أمن المعلومات للدراسات العليا بجامعة Georgia Tech (CS 6035: https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security).
+يبحث عن صفقات الشركات الناشئة الواعدة لـ GoingVC (<https://www.goingvc.com/>)، ويُقدّم الاستشارات بانتظام، ويُجري العناية الواجبة، ويعمل على إيصال تلك الصفقات إلى الاستثمار. كما يعمل مساعداً تدريسياً في مادة أمن المعلومات للدراسات العليا بجامعة Georgia Tech (CS 6035: https://www.omscs.gatech.edu/cs-6035-introduction-to-information-security).
 
 ظهر في وسائل إعلامية متعددة للحديث عن الإعلام والأمن السيبراني، وحاز على لقب Rutgers 30 Under 30، وتحدّث إلى NPR بوصفه أحد أوائل من اكتشفوا ظاهرة التلاعب بتعليقات هيئة الاتصالات الفيدرالية (FCC) عام 2016.
 
