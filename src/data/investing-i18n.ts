@@ -38,14 +38,13 @@ export type InvestingStrings = {
   boardRowTitle: string;
   boardRowNote: string;
   boardNote: string;
-  boardProud: string;
-  dfdfTitle: string;
-  dfdfSub: string;
   boardStamp: string;
-  advTitle: string;
-  mentorOrgTitle: string;
-  mentorTitle: string;
-  mentorSub: string;
+  boardColType: string;
+  boardColOrg: string;
+  boardColRole: string;
+  /** Type labels and per-row roles for the closing-bell table (organization names are never translated). */
+  boardTypes: Record<"investor" | "fund" | "advisor" | "mentor" | "mentee", string>;
+  boardRoles: Record<"proud" | "rental" | "dfdf" | "advisor" | "tektonik" | "ironKey" | "goingVc" | "vcUniversity" | "mint" | "founderInstitute" | "menteeMint", string>;
   /** Overrides keyed by asset-class id; missing ids fall back to EN data */
   assets: Record<string, AssetClassStrings>;
 };
@@ -82,14 +81,12 @@ const en: InvestingStrings = {
   boardRowTitle: "Private investments",
   boardRowNote: "since Sept 2024",
   boardNote: "Estimated total value ÷ capital invested, as of Oct 2026.",
-  boardProud: "Proud to have been part of",
-  dfdfTitle: "Dubai Future District Fund",
-  dfdfSub: "My favorite calls from DFDF that I've worked on.",
   boardStamp: "estimates, not a guarantee of future returns",
-  advTitle: "Advisor to",
-  mentorOrgTitle: "Mentor at",
-  mentorTitle: "Mentored in Egypt",
-  mentorSub: "Subject Matter Mentor at the MINT incubator (EGBANK), Cairo, Cycle 15 (2026). I've mentored Egyptian startups there since 2020. I also mentor founders with Founder Institute (fi.co).",
+  boardColType: "Type",
+  boardColOrg: "Organization",
+  boardColRole: "Relationship",
+  boardTypes: { investor: "INVESTOR", fund: "FUND", advisor: "ADVISOR", mentor: "MENTOR", mentee: "MENTEE" },
+  boardRoles: { proud: "Proud to have been part of", rental: "Texas short-term rental", dfdf: "Investor via Dubai Future District Fund", advisor: "Advisor", tektonik: "Advisory board, seed deep-tech fund", ironKey: "Member, web3 venture group", goingVc: "Principal Investor", vcUniversity: "Volunteer mentor", mint: "Subject Matter Mentor, Cairo, Cycle 15 (2026); mentoring since 2020", founderInstitute: "Mentor to founders", menteeMint: "Mentored via MINT incubator, Egypt" },
   assets: {},
 };
 
@@ -124,14 +121,12 @@ const ar: InvestingStrings = {
   boardRowTitle: "الاستثمارات الخاصة",
   boardRowNote: "منذ سبتمبر 2024",
   boardNote: "إجمالي القيمة التقديرية ÷ رأس المال المستثمر، حتى أكتوبر 2026.",
-  boardProud: "فخور بأنني كنت جزءًا منها",
-  dfdfTitle: "Dubai Future District Fund (DFDF)",
-  dfdfSub: "أفضل اختياراتي من DFDF التي عملت عليها.",
   boardStamp: "تقديرات وليست ضمانًا للعوائد المستقبلية",
-  advTitle: "مستشار لدى",
-  mentorOrgTitle: "مرشد في",
-  mentorTitle: "أرشدتهم في مصر",
-  mentorSub: "مرشد متخصص في حاضنة MINT (EGBANK) بالقاهرة، الدورة 15 (2026). أرشد شركات ناشئة مصرية هناك منذ 2020. وأرشد أيضًا مؤسسين عبر Founder Institute (fi.co).",
+  boardColType: "النوع",
+  boardColOrg: "الجهة",
+  boardColRole: "العلاقة",
+  boardTypes: { investor: "مستثمر", fund: "صندوق", advisor: "مستشار", mentor: "مرشد", mentee: "مُرشَد" },
+  boardRoles: { proud: "فخور بأنني كنت جزءًا منها", rental: "عقار إيجار قصير الأجل في تكساس", dfdf: "مستثمر عبر Dubai Future District Fund", advisor: "مستشار", tektonik: "مجلس استشاري، صندوق تقنيات عميقة في مرحلة البذرة", ironKey: "عضو، مجموعة استثمار web3", goingVc: "مستثمر رئيسي (Principal)", vcUniversity: "مرشد متطوع", mint: "مرشد متخصص، القاهرة، الدورة 15 (2026)؛ أرشد منذ 2020", founderInstitute: "مرشد للمؤسسين", menteeMint: "أُرشدت عبر حاضنة MINT، مصر" },
   assets: {
     vc: {
       name: "رأس المال الجريء",
@@ -233,14 +228,12 @@ const zh: InvestingStrings = {
   boardRowTitle: "私募投资",
   boardRowNote: "自 2024 年 9 月起",
   boardNote: "估算总价值 ÷ 投入资本，截至 2026 年 10 月。",
-  boardProud: "我自豪参与的项目",
-  dfdfTitle: "Dubai Future District Fund (DFDF)",
-  dfdfSub: "我在 DFDF 参与过的最喜欢的几笔投资。",
   boardStamp: "为估算值，不代表未来回报",
-  advTitle: "担任顾问的公司",
-  mentorOrgTitle: "担任导师的项目",
-  mentorTitle: "我在埃及辅导的团队",
-  mentorSub: "开罗 MINT 孵化器 (EGBANK) 第 15 期 (2026) 的领域专家导师。自 2020 年起辅导埃及初创公司。同时也是 Founder Institute (fi.co) 的创业者导师。",
+  boardColType: "类型",
+  boardColOrg: "机构",
+  boardColRole: "关系",
+  boardTypes: { investor: "投资人", fund: "基金", advisor: "顾问", mentor: "导师", mentee: "学员" },
+  boardRoles: { proud: "我自豪参与的项目", rental: "德州短租房产", dfdf: "通过 Dubai Future District Fund 投资", advisor: "顾问", tektonik: "顾问委员会，种子期深科技基金", ironKey: "成员，web3 风险投资团体", goingVc: "主要投资人（Principal）", vcUniversity: "志愿导师", mint: "领域专家导师，开罗，第 15 期 (2026)；自 2020 年起辅导", founderInstitute: "创业者导师", menteeMint: "通过 MINT 孵化器辅导，埃及" },
   assets: {
     vc: {
       name: "风险投资",

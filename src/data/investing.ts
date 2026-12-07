@@ -170,14 +170,16 @@ export const advisories: Investment[] = [
   // Tektonik Ventures (formerly Cultiv Ventures): seed-stage deep-tech fund, David sits on its advisory board. href is their LinkedIn (given by David 2026-10-27); tektonikventures.com failed TLS that day.
   { name: "Tektonik Ventures", href: "https://www.linkedin.com/company/tektonikventures/home/" },
   // Iron Key: web3 venture group (VentureDAO angel network); David is a member. href is its public Notion page (200 on 2026-10-29).
-  { name: "Iron Key", href: "https://iron-key.notion.site/Iron-Key-Ventures-132576345e3a46d2997a37cb5b5cfd76" },
+  { name: "Iron Key Ventures", href: "https://iron-key.notion.site/Iron-Key-Ventures-132576345e3a46d2997a37cb5b5cfd76" },
   // GoingVC (GVC): David is a Principal. Listed here beside the other venture groups; href is its public site.
-  { name: "GoingVC (GVC)", href: "https://www.goingvc.com/" },
+  { name: "GoingVC", href: "https://www.goingvc.com/" },
 ];
 
 /** Programs where David volunteers as a mentor. */
 export const mentorships: Investment[] = [
   { name: "Venture Forward VC University", href: "https://ventureforward.org/programs-initiatives/vc-university/mentorship-program/volunteer-info/" },
+  { name: "MINT incubator (EGBANK)" },
+  { name: "Founder Institute", href: "https://fi.co" },
 ];
 
 /**
@@ -193,4 +195,31 @@ export const mentees: Investment[] = [
   { name: "Ts3era", href: "https://ts3era.com" },
   { name: "Waffar Pay" },
   { name: "Mawlny", href: "https://mawlny.com" },
+];
+
+export type BoardType = "investor" | "fund" | "advisor" | "mentor" | "mentee";
+export type BoardRole =
+  | "proud" | "rental" | "dfdf" | "advisor" | "tektonik" | "ironKey" | "goingVc"
+  | "vcUniversity" | "mint" | "founderInstitute" | "menteeMint";
+export type BoardRow = Investment & { type: BoardType; role: BoardRole };
+
+const tag = (type: BoardType, role: (c: Investment) => BoardRole) => (c: Investment): BoardRow => ({ ...c, type, role: role(c) });
+
+const advisorRole: Record<string, BoardRole> = {
+  "Tektonik Ventures": "tektonik",
+  "Iron Key Ventures": "ironKey",
+  GoingVC: "goingVc",
+};
+const mentorRole: Record<string, BoardRole> = {
+  "MINT incubator (EGBANK)": "mint",
+  "Founder Institute": "founderInstitute",
+};
+
+/** One flat, typed list behind the closing-bell table on the Investing page. */
+export const boardRows: BoardRow[] = [
+  ...proudDeals.map(tag("investor", c => (c.name.startsWith("Airbnb") ? "rental" : "proud"))),
+  ...dfdfDeals.map(tag("fund", () => "dfdf")),
+  ...advisories.map(tag("advisor", c => advisorRole[c.name] ?? "advisor")),
+  ...mentorships.map(tag("mentor", c => mentorRole[c.name] ?? "vcUniversity")),
+  ...mentees.map(tag("mentee", () => "menteeMint")),
 ];
