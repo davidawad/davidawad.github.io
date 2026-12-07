@@ -43,6 +43,7 @@ export type InvestingStrings = {
   dfdfSub: string;
   boardStamp: string;
   advTitle: string;
+  mentorOrgTitle: string;
   mentorTitle: string;
   mentorSub: string;
   /** Overrides keyed by asset-class id; missing ids fall back to EN data */
@@ -86,6 +87,7 @@ const en: InvestingStrings = {
   dfdfSub: "My favorite calls from DFDF that I've worked on.",
   boardStamp: "estimates, not a guarantee of future returns",
   advTitle: "Advisor to",
+  mentorOrgTitle: "Mentor at",
   mentorTitle: "Mentored in Egypt",
   mentorSub: "Subject Matter Mentor at the MINT incubator (EGBANK), Cairo, Cycle 15 (2026). I've mentored Egyptian startups there since 2020. I also mentor founders with Founder Institute (fi.co).",
   assets: {},
@@ -127,6 +129,7 @@ const ar: InvestingStrings = {
   dfdfSub: "أفضل اختياراتي من DFDF التي عملت عليها.",
   boardStamp: "تقديرات وليست ضمانًا للعوائد المستقبلية",
   advTitle: "مستشار لدى",
+  mentorOrgTitle: "مرشد في",
   mentorTitle: "أرشدتهم في مصر",
   mentorSub: "مرشد متخصص في حاضنة MINT (EGBANK) بالقاهرة، الدورة 15 (2026). أرشد شركات ناشئة مصرية هناك منذ 2020. وأرشد أيضًا مؤسسين عبر Founder Institute (fi.co).",
   assets: {
@@ -235,6 +238,7 @@ const zh: InvestingStrings = {
   dfdfSub: "我在 DFDF 参与过的最喜欢的几笔投资。",
   boardStamp: "为估算值，不代表未来回报",
   advTitle: "担任顾问的公司",
+  mentorOrgTitle: "担任导师的项目",
   mentorTitle: "我在埃及辅导的团队",
   mentorSub: "开罗 MINT 孵化器 (EGBANK) 第 15 期 (2026) 的领域专家导师。自 2020 年起辅导埃及初创公司。同时也是 Founder Institute (fi.co) 的创业者导师。",
   assets: {

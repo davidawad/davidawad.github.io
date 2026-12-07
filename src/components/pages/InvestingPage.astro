@@ -2,7 +2,7 @@
 import Layout from "@layouts/Layout.astro";
 import Header from "@components/Header.astro";
 import Footer from "@components/Footer.astro";
-import { assetClasses, questions as enQuestions, privatePortfolio, proudDeals, dfdfDeals, advisories, mentees } from "@/data/investing";
+import { assetClasses, questions as enQuestions, privatePortfolio, proudDeals, dfdfDeals, advisories, mentorships, mentees } from "@/data/investing";
 import { investingStrings } from "@/data/investing-i18n";
 import type { LocaleKey } from "@/i18n/config";
 
@@ -292,6 +292,12 @@ const today = new Date().toISOString().slice(0, 10);
           <p class="board-group-label">{s.advTitle}</p>
           <ul class="deal-links">
             {advisories.map(c => (<li>{c.href ? <a href={c.href} target="_blank" rel="noopener noreferrer">{c.name}</a> : <span>{c.name}</span>}</li>))}
+          </ul>
+        </div>
+        <div class="board-group">
+          <p class="board-group-label">{s.mentorOrgTitle}</p>
+          <ul class="deal-links">
+            {mentorships.map(c => (<li><a href={c.href} target="_blank" rel="noopener noreferrer">{c.name}</a></li>))}
           </ul>
         </div>
         <p class="tape-close-stamp">{s.boardStamp} &nbsp;&middot;&nbsp; {today}</p>

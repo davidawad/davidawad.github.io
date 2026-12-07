@@ -175,6 +175,11 @@ export const advisories: Investment[] = [
   { name: "GoingVC (GVC)", href: "https://www.goingvc.com/" },
 ];
 
+/** Programs where David volunteers as a mentor. */
+export const mentorships: Investment[] = [
+  { name: "Venture Forward VC University", href: "https://ventureforward.org/programs-initiatives/vc-university/mentorship-program/volunteer-info/" },
+];
+
 /**
  * Egyptian startups David mentored through the MINT incubator (EGBANK), newest first.
  * Source: ~/desk/Personal/Memberships/MINT Incubator (EGBANK)/00-notes/mentees.org
