@@ -56,6 +56,15 @@ export default defineConfig({
         defaultLocale: DEFAULT_LOCALE,
         locales: LOCALES_TO_LANG,
       },
+      // Every hreflang group also names its x-default (the default-locale URL),
+      // matching the <link rel="alternate" hreflang="x-default"> in page heads.
+      serialize: item => {
+        const def = item.links?.find(l => l.lang === LOCALES_TO_LANG[DEFAULT_LOCALE]);
+        if (def && !item.links.some(l => l.lang === "x-default")) {
+          item.links = [...item.links, { url: def.url, lang: "x-default" }];
+        }
+        return item;
+      },
     }),
     seoLinks(),
   ],
