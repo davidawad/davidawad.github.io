@@ -139,6 +139,28 @@ So the smart people mostly have _reasons_. Whether those reasons caused the beli
 
 ---
 
+## Are people just saying whatever sounds acceptable?
+
+There's a popular version of this theory where people don't believe anything, they just say whatever they think other people want to hear. Women get singled out a lot in that version.
+
+There's a real effect, but it's smaller than the folklore.
+
+People do keep quiet in public. In a 2020 Cato/YouGov poll, 62% of Americans said the political climate stops them from saying things they believe, up from 58% in 2017 ([Cato, 2020](https://www.cato.org/survey-reports/poll-62-americans-say-they-have-political-views-theyre-afraid-share)). That's a lot of people biting their tongues at Thanksgiving.
+
+But biting your tongue at Thanksgiving isn't lying to an anonymous survey. Blair, Coppock and Moor pooled 30 years of list experiments, a survey design that lets you admit something without anyone knowing it was you, and compared them with asking directly ([APSR, 2020](https://alexandercoppock.com/blair_coppock_moor_2020.pdf)).
+
+The gap is usually under 10 percentage points and close to zero for prejudice. It's bigger on things like vote buying and opinions about authoritarian governments.
+
+On the gender question, women do give more socially approved answers on some measures. 
+
+In ethics surveys, women look more ethical than men, but most of that gap disappears once you control for the tendency to give approved answers ([Dalton and Ortegren, 2011](https://link.springer.com/article/10.1007/s10551-011-0843-8)).
+
+And women say "don't know" more often on political knowledge quizzes where men guess, which makes the knowledge gap look bigger than it is ([Mondak and Anderson, 2004](https://surveyinsights.org/?p=16162)). That's a difference in confidence, not in honesty.
+
+So people hide their opinions in public but mostly report them on anonymous surveys. That's what I'd expect if they really hold the opinions and are just being careful, not if they believe nothing at all.
+
+---
+
 ## Is following the team dumb?
 
 Not necessarily, and it's worth steelmanning.
@@ -193,3 +215,7 @@ All links checked 2026-12-18 (DOIs verified against Crossref metadata, one looku
 12. Stanovich, K., West, R., Toplak, M. (2013). Myside Bias, Rational Thinking, and Intelligence. Current Directions in Psychological Science 22(4). https://doi.org/10.1177/0963721413480174
 13. Mercier, H., Sperber, D. (2011). Why do humans reason? Behavioral and Brain Sciences 34(2). https://doi.org/10.1017/S0140525X10000968
 14. Lupia, A. (1994). Shortcuts Versus Encyclopedias. APSR 88(1). https://doi.org/10.2307/2944882
+15. Cato Institute / YouGov (2020). Poll: 62% of Americans Say They Have Political Views They're Afraid to Share. https://www.cato.org/survey-reports/poll-62-americans-say-they-have-political-views-theyre-afraid-share
+16. Blair, G., Coppock, A., Moor, M. (2020). When to Worry about Sensitivity Bias. APSR 114(4). https://doi.org/10.1017/S0003055420000374
+17. Dalton, D., Ortegren, M. (2011). Gender Differences in Ethics Research: The Importance of Controlling for the Social Desirability Response Bias. Journal of Business Ethics 103(1). https://doi.org/10.1007/s10551-011-0843-8
+18. Mondak, J., Anderson, M. (2004). The Knowledge Gap: A Reexamination of Gender-Based Differences in Political Knowledge. Journal of Politics 66(2).
