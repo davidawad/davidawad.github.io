@@ -218,4 +218,4 @@ All links checked 2026-12-18 (DOIs verified against Crossref metadata, one looku
 15. Cato Institute / YouGov (2020). Poll: 62% of Americans Say They Have Political Views They're Afraid to Share. https://www.cato.org/survey-reports/poll-62-americans-say-they-have-political-views-theyre-afraid-share
 16. Blair, G., Coppock, A., Moor, M. (2020). When to Worry about Sensitivity Bias. APSR 114(4). https://doi.org/10.1017/S0003055420000374
 17. Dalton, D., Ortegren, M. (2011). Gender Differences in Ethics Research: The Importance of Controlling for the Social Desirability Response Bias. Journal of Business Ethics 103(1). https://doi.org/10.1007/s10551-011-0843-8
-18. Mondak, J., Anderson, M. (2004). The Knowledge Gap: A Reexamination of Gender-Based Differences in Political Knowledge. Journal of Politics 66(2).
+18. Mondak, J., Anderson, M. (2004). The Knowledge Gap: A Reexamination of Gender-Based Differences in Political Knowledge. Journal of Politics 66(2). https://doi.org/10.1111/j.1468-2508.2004.00161.x
