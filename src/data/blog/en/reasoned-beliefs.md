@@ -149,7 +149,7 @@ People do keep quiet in public. In a 2020 Cato/YouGov poll, 62% of Americans sai
 
 But biting your tongue at Thanksgiving isn't lying to an anonymous survey. Blair, Coppock and Moor pooled 30 years of list experiments, a survey design that lets you admit something without anyone knowing it was you, and compared them with asking directly ([APSR, 2020](https://alexandercoppock.com/blair_coppock_moor_2020.pdf)).
 
-The gap is usually under 10 percentage points and close to zero for prejudice. It's bigger on things like vote buying and opinions about authoritarian governments.
+Direct answers usually land within 10 percentage points of the list-experiment results, and close to zero apart for prejudice. It's bigger on things like vote buying and opinions about authoritarian governments.
 
 On the gender question, women do give more socially approved answers on some measures. 
 
