@@ -8,7 +8,7 @@ draft: false
 tags:
   - docs
 ogImage: ""
-description: ""
+description: "David Awad's recommended reading list: books he has read himself and would suggest to anyone, in the order he would read them starting from scratch."
 layout: ../layouts/PageLayout.astro
 ---
 

@@ -14,6 +14,8 @@ import type { LocaleKey } from "@/i18n/config";
 export type EngineeringStrings = {
   /** Browser tab title segment, e.g. "engineering" */
   pageTitle: string;
+  /** <meta name="description"> for the page */
+  metaDescription: string;
   /** The single serif identity statement (H1) */
   identity: string;
   /** Full man-page preamble rendered inside the <pre> block */
@@ -33,6 +35,7 @@ export type EngineeringStrings = {
 
 const en: EngineeringStrings = {
   pageTitle: "engineering",
+  metaDescription: "Open-source projects by David Awad, lawyer, investor and engineer: Rust API clients, Emacs packages, Bend 2 tools and legal tech, newest first.",
   identity: "Engineering.",
   manText: `NAME
     david(1) — lawyer, investor, engineer.  Ships open-source side projects.
@@ -104,6 +107,7 @@ LEGEND
 
 const ar: EngineeringStrings = {
   pageTitle: "هندسة",
+  metaDescription: "مشاريع مفتوحة المصدر من ديفيد عوض، المحامي والمستثمر والمهندس: مكتبات Rust لواجهات البرمجة، وحزم Emacs، وأدوات Bend 2، وتقنيات قانونية، الأحدث أولاً.",
   identity: "الهندسة.",
   manText: `NAME
     david(1) — محامٍ ومستثمر ومهندس. يبني مشاريع جانبية مفتوحة المصدر.
@@ -210,6 +214,7 @@ LEGEND
 
 const zh: EngineeringStrings = {
   pageTitle: "工程",
+  metaDescription: "大卫·阿瓦德（律师、投资人、工程师）的开源项目：Rust API 客户端、Emacs 扩展包、Bend 2 工具和法律科技，按时间由新到旧排列。",
   identity: "工程。",
   manText: `NAME
     david(1) — 律师、投资人、工程师。业余打造开源项目。

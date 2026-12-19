@@ -8,12 +8,12 @@ draft: false
 tags:
   - docs
 ogImage: ""
-description: "A brief overview of the so called ghost gun and it's legal treatment as software."
+description: "A brief overview of the so called ghost gun and its legal treatment as software, starting with the history of 3D printed weapons like the Liberator."
 ---
 
 ### _The History of 3D Printed Weapons in America_
 
-![](/assets/img/3d_1.jpeg)
+![The Liberator, a 3D printed handgun](/assets/img/3d_1.jpeg)
 
 ###### The liberator, a 3D printed handgun
 
@@ -49,7 +49,7 @@ Our story begins where most violence happens, Little rock, Arkansas. In the Summ
 
 In August a month later, Indiegogo.com removed DD’s inaugural fundraising campaign from its website, citing a terms of service violation. This removal prompted a backlash in the tech community, and the Bitcoin community helped fund the Wiki Weapon. By September 2012, DD had raised enough money to start prototyping and experimentation, when industry player Stratasys (a popular manufacturer of 3D printers) scandalously revoked its lease with the company and quickly repossessed its printer. This repossession, one of the first of its kind, made world news, and the Wiki Weapon found even more support. Research and development continued. . .
 
-![](/assets/img/3d_3.jpeg)
+![The Liberator parts printed and disassembled](/assets/img/3d_3.jpeg)
 
 ###### The liberator parts printed and disassembled.
 

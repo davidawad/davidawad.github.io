@@ -8,7 +8,7 @@ draft: false
 tags:
   - docs
 ogImage: ""
-description: "and the weird implications observation can have on our intuition."
+description: "Why small distances don't mean anything, and the weird implications observation can have on our intuition, from Newton's flaming laser sword to Heisenberg."
 ---
 
 **Newton** once famously said something that came to be known as his “flaming laser sword.” It came from a shared scientific belief that if something couldn’t be measured, it was useless to debate the nature of that thing.

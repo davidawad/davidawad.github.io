@@ -68,7 +68,7 @@ const rows = sortedProjects.map(p => ({
 const totalLine = `total ${rows.length}`;
 ---
 
-<Layout title={`${s.pageTitle} | ${SITE.title}`} llmUrl={`${prefix}/engineering/llms.txt`}>
+<Layout title={`${s.pageTitle} | ${SITE.title}`} description={s.metaDescription} llmUrl={`${prefix}/engineering/llms.txt`}>
   <Header />
   <main id="main-content" class="app-layout pb-16 pt-6">
     <section class="terminal live" aria-label="Engineering projects rendered as a terminal session">

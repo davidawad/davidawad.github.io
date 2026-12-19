@@ -52,7 +52,7 @@ export type InvestingStrings = {
 const en: InvestingStrings = {
   pageTitle: "Investing — David Awad",
   description:
-    "Capital, conviction, and the eight ways I allocate it.",
+    "Capital, conviction, and the eight ways I allocate it: the questions David Awad asks founders, and the investments, funds and mentorships behind them.",
   eyebrow: "DAVID AWAD / INVESTING / 2026",
   headline: "READ THE TAPE.",
   subhead:
@@ -93,7 +93,7 @@ const en: InvestingStrings = {
 const ar: InvestingStrings = {
   pageTitle: "استثمار — ديفيد عوض",
   description:
-    "عن رأس المال والقناعة والطرق الثماني التي أوزّعه بها.",
+    "عن رأس المال والقناعة والطرق الثماني التي أوزّعه بها: الأسئلة التي يطرحها ديفيد عوض على المؤسسين، والاستثمارات والصناديق والإرشاد الذي يقف وراءها.",
   eyebrow: "ديفيد عوض / الاستثمار / 2026",
   headline: "اقرأ الشريط.",
   subhead: "عن رأس المال والقناعة والطرق الثماني التي أوزّعه بها.",
@@ -200,7 +200,7 @@ const ar: InvestingStrings = {
 
 const zh: InvestingStrings = {
   pageTitle: "投资 — David Awad",
-  description: "资本、信念，以及我配置资本的八种方式。",
+  description: "资本、信念，以及我配置资本的八种方式：大卫·阿瓦德向创始人提出的问题，以及背后的投资、基金和导师工作。",
   eyebrow: "DAVID AWAD / 投资 / 2026",
   headline: "读盘。",
   subhead: "资本、信念，以及我配置资本的八种方式。",

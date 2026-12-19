@@ -2,6 +2,7 @@
 layout: ../layouts/PageLayout.astro
 title: "An Open Letter"
 llmUrl: /about/llms.txt
+description: "An open letter from David Awad: an Egyptian American engineer turned investor turned lawyer, what he works on now, and his professional bio."
 ---
 
 Hi there, I'm David.

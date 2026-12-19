@@ -25,7 +25,12 @@ export interface Props {
 
 const { post, posts = [] } = Astro.props;
 
-const { title, author, description, ogImage, pubDatetime, tags } = post.data;
+const { title, metaTitle, author, description, ogImage, pubDatetime, modDatetime, tags } = post.data;
+
+// <title> for search results: "<title> | David Awad" when that fits in 70
+// characters, otherwise the post's metaTitle (or bare title) without the suffix.
+const suffixed = `${metaTitle ?? title} | David Awad`;
+const headTitle = suffixed.length <= 70 ? suffixed : (metaTitle ?? title);
 
 const { Content } = await render(post);
 
@@ -52,11 +57,12 @@ const nextPost =
 ---
 
 <Layout
-  title={`${title} | David Awad`}
+  title={headTitle}
   author={author}
   description={metaDescription}
   ogImage={ogUrl}
   pubDatetime={pubDatetime}
+  modDatetime={modDatetime}
   scrollSmooth={true}
   llmUrl={llmUrl}
 >

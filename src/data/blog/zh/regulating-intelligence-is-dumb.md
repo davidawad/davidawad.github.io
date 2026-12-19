@@ -13,7 +13,7 @@ ogImage: "/assets/img/gpu_lonestar.jpeg"
 description: "我们深入探讨支持监管人工智能的核心论点，并证明这些论点在道德上站不住脚、在实践中行不通、在法律上违宪，只会损害美国的利益。"
 ---
 
-![](/assets/img/gpu_lonestar.jpeg)
+![一张显卡，上方一颗孤星，下方写着 Come and Take It](/assets/img/gpu_lonestar.jpeg)
 
 这篇文章是我对"为何在国内监管人工智能是过去十年最糟糕的政策主张之一"的最终陈述——以及为何拜登政府这道具体的行政令违宪。
 
@@ -218,7 +218,7 @@ AI应该像现在监管谷歌那样被监管——也就是说，*不监管*。
 
 最后，只是为了证明这一点：
 
-![](/assets/img/aireg_2.png)
+![GPT-4 对话截图：回答它无法终结文明](/assets/img/aireg_2.png)
 
 你看，没有人会被显卡杀死。
 

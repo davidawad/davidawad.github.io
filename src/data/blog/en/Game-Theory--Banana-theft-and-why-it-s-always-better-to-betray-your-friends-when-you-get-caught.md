@@ -2,6 +2,7 @@
 author: David Awad
 pubDatetime: 2015-12-25T07:17:15Z
 title: Game Theory, Banana Theft, and Why It's Always Better to Betray Friends if You Get Caught.
+metaTitle: "Game Theory, Banana Theft, and Betraying Friends if Caught"
 postSlug: 12-25-Game-Theory--Banana-theft-and-why-it-s-always-better-to-betray-your-friends-when-you-get-caught
 featured: false
 draft: false

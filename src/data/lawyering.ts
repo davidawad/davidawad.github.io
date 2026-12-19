@@ -22,6 +22,8 @@ export type Testimonial = {
 
 export type LawyeringContent = {
   pageTitle: string;
+  /** <meta name="description"> for the page */
+  metaDescription: string;
   headline: string;
   subtitle: string;
   thenLabel: string;
@@ -43,6 +45,7 @@ export type LawyeringContent = {
 
 const en: LawyeringContent = {
   pageTitle: "lawyering",
+  metaDescription: "David Awad on the legal work he does and once needed done for him: acquisitions, venture capital, real estate, technology litigation and privacy.",
   headline: "On both sides.",
   subtitle: "An essay on the work I do — and the work I used to need done for me.",
   thenLabel: "Then.",
@@ -169,6 +172,7 @@ const en: LawyeringContent = {
 
 const ar: LawyeringContent = {
   pageTitle: "المحاماة",
+  metaDescription: "ديفيد عوض عن العمل القانوني الذي يقوم به اليوم وكان يحتاجه بالأمس: الاستحواذات، ورأس المال الجريء، والعقارات، ونزاعات التكنولوجيا، وخصوصية البيانات.",
   headline: "على الجانبين.",
   subtitle: "مقال عن العمل الذي أقوم به — والعمل الذي كنت أحتاج من يقوم به لأجلي.",
   thenLabel: "حينها.",
@@ -295,6 +299,7 @@ const ar: LawyeringContent = {
 
 const zh: LawyeringContent = {
   pageTitle: "律师业务",
+  metaDescription: "大卫·阿瓦德谈他现在做的法律工作，以及他曾经需要别人替他完成的工作：收购、风险投资、房地产、科技诉讼和数据隐私。",
   headline: "两边都站过。",
   subtitle: "一篇关于我现在做的工作 — 以及我曾经需要别人为我做的工作 — 的文章。",
   thenLabel: "那时。",

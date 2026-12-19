@@ -8,7 +8,7 @@ draft: false
 tags:
   - school
 ogImage: ""
-description: "My review of the Georgia Tech OMSCS Master's program in Computer Science."
+description: "My review of the Georgia Tech OMSCS Master's program in Computer Science: the computing systems courses I took and what earning the degree online was like."
 ---
 
 I've finally completed my Master's in computer science.

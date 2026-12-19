@@ -3,6 +3,11 @@ import type { I18nStrings } from "@/i18n/types";
 const baseStrings = {
   "site.title": "David Awad",
   "site.desc": "David Awad's personal blog site.",
+  "site.metaDesc": "David Awad is an attorney, investor and engineer writing about the future of inventing, investing and philosophy, from law and physics to software.",
+  "posts.metaDesc": "Every essay David Awad has published on law, investing, physics, mathematics, philosophy and software engineering, newest first.",
+  "posts.pageOf": "Page {page} of {total}.",
+  "tag.metaDesc": "Essays by David Awad tagged \"{name}\", part of his writing on law, investing, physics, mathematics, philosophy and software.",
+  "tags.metaDesc": "Browse every topic David Awad writes about, from law and policy to physics, mathematics, markets, investing and software engineering.",
 };
 
 const ENLocale: I18nStrings = {
@@ -47,6 +52,7 @@ const ENLocale: I18nStrings = {
   pageNotFound: "Page Not Found",
   notFound: "Not Found",
   "footer.privacy": "Privacy",
+  "footer.businesses": "Businesses",
   "footer.text": "Copyright © {year} | All rights reserved",
   "date.published": "Published",
   "date.updated": "Updated",

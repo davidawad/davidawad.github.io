@@ -3,6 +3,11 @@ import type { I18nStrings } from "@/i18n/types";
 const baseStrings = {
   "site.title": "大卫·阿瓦德",
   "site.desc": "大卫·阿瓦德的个人博客与作品集。",
+  "site.metaDesc": "大卫·阿瓦德是一名律师、投资人和工程师，撰写关于发明、投资与哲学未来的文章，内容涵盖法律、物理、数学、市场和软件工程。他的个人博客与作品集。",
+  "posts.metaDesc": "大卫·阿瓦德发表的全部文章，涵盖法律、投资、物理、数学、哲学和软件工程，按发布时间由新到旧排列。",
+  "posts.pageOf": "第{page}页，共{total}页。",
+  "tag.metaDesc": "大卫·阿瓦德标记为\"{name}\"的文章，属于他关于法律、投资、物理、数学、哲学和软件工程的写作。",
+  "tags.metaDesc": "浏览大卫·阿瓦德写过的所有主题，从法律与政策到物理、数学、市场、投资和软件工程。",
 };
 
 const ZHLocale: I18nStrings = {
@@ -47,6 +52,7 @@ const ZHLocale: I18nStrings = {
   pageNotFound: "页面未找到",
   notFound: "未找到",
   "footer.privacy": "隐私",
+  "footer.businesses": "创业项目",
   "footer.text": "版权所有 © {year} | 保留所有权利",
   "date.published": "发布于",
   "date.updated": "更新于",

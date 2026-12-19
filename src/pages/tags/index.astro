@@ -7,13 +7,14 @@ import Tag from "@components/Tag.astro";
 import getUniqueTags from "@utils/getUniqueTags";
 import { getPostsByLocale } from "@utils/posts";
 import { SITE } from "@config";
+import { translateFor } from "@/i18n/utils";
 
 const posts = await getPostsByLocale("en");
 
 let tags = getUniqueTags(posts);
 ---
 
-<Layout title={`Tags | ${SITE.title}`}>
+<Layout title={`Tags | ${SITE.title}`} description={translateFor("en")("tags.metaDesc")}>
   <Header activeNav="tags" />
   <Main pageTitle="Tags" pageDesc="All the tags used in posts.">
     <ul class="flex flex-wrap gap-x-6 gap-y-4">

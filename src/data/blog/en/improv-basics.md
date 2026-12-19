@@ -8,7 +8,7 @@ draft: false
 tags:
   - docs
 ogImage: ""
-description: Basics of improv comedy and how useful it could be for you
+description: "Basics of improv comedy and how useful it could be for you: quick thoughts on using improv to free yourself from shame and pride so you can start to be funny."
 ---
 
 I put together a post with some quick thoughts on how to do improv comedy, and how you can use it to free yourself from shame and pride so you can start to be funny.

@@ -1,10 +1,11 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "publications"
+description: "David Awad's talks, books, papers, online lessons, notes and media appearances, on topics from bitcoin and Maxwell's equations to running great teams."
 ---
 
 
-### This page is a collection of all of my talks, notes, slides and videos. Feel free to look through it.
+#### This page is a collection of all of my talks, notes, slides and videos. Feel free to look through it.
 
 ![David Awad giving a lecture](/assets/img/lecture.jpg)
 
@@ -31,22 +32,22 @@ I've given talks and written articles and notes on all kinds of topics from bitc
 
 ---
 
-# Books
+## Books
 ---
 
-### The Life of a Professional
-#### 100 Life Pro-Tips by David Awad
+#### The Life of a Professional
+##### 100 Life Pro-Tips by David Awad
 
 ![Book cover](/assets/img/book_cover.png)
 
 This book is a collection of tips, tricks, and jokes that I wrote over the span of my college years— a very formative time in my life, indeed. While going through this time, I took notes on experiences that have really stuck with me. It contains lessons I’ve learned in trying to live my own life. Each of these “pro-tips” contains some commentary from myself that provides additional discussion or context on how that pro-tip came to be. They will probably come across as streams of consciousness, segments of jokes, barside storytelling, and very rare glimmers of poetic insight.
 
 
-#### Purchase:
+##### Purchase:
 [Available on Amazon](http://bit.ly/lifeprotips)
 
 
-# Talks
+## Talks
 ---
 
 If you're here looking for slides from one of my talks you can find all of those links here.
@@ -80,9 +81,9 @@ If you're here looking for slides from one of my talks you can find all of those
 
 ---
 
-# Online Lessons
+## Online Lessons
 
-## Codecademy
+### Codecademy
 
 The links below are links to [my YouTube channel](https://www.youtube.com/watch?v=tKsFSgAYxxc&list=PLam0LbuQXDRxMFKhE4HxztT6fSorkwVB8) where I keep the lectures from my video courses on Codecademy.
 
@@ -98,7 +99,7 @@ There are more links on the channel, but these are a few of them.
 
 
 
-# Papers
+## Papers
 ---
 
 Formal things I've allegedly written.
@@ -106,12 +107,12 @@ Formal things I've allegedly written.
 Here's a link to my [Google Scholar Page](https://scholar.google.com/citations?view_op=list_works&hl=en&user=97xNrt0AAAAJ&gmla=AJsN-F5-Lf2H3ajYjjA1YQWyV3Hxc1r-KiexGNz4CYAiIygo6wtfGoB6Tp0rX0BBlcjrA6yViodHB_aswmYntFphnem5Nt_hkZ2E6ZsXwWYCXdxQssr5mP8).
 
 
-## Human Computer Interaction
+### Human Computer Interaction
 
 - [Thoth: Improved Rapid Serial Visual Presentation using Natural Language Processing](https://arxiv.org/abs/1908.01699)
 
 
-## Math
+### Math
 
 - [A little Modulo Lemma by David Awad and Dylan Lesko](https://github.com/DavidAwad/Papers/raw/master/Mathematics/Modulo%20Lemma.pdf)
 
@@ -122,15 +123,15 @@ Here's a link to my [Google Scholar Page](https://scholar.google.com/citations?v
 
 
 
-# Notes
+## Notes
 ---
 
 
-## Computer Science
+### Computer Science
 
  - [The Master Theorem](https://github.com/DavidAwad/Papers/raw/master/Computer%20Science/The%20Master%20Theorem.pdf)
 
-## Physics
+### Physics
  - [An Intuitive Derivation of the Work Energy Theorem](https://github.com/DavidAwad/Papers/raw/master/Physics/Work%20Energy.pdf)
 
  - [An Intuitive Derivation of Escape Velocity](https://github.com/DavidAwad/Papers/raw/master/Physics/Escape%20Velocity.pdf)
@@ -193,7 +194,7 @@ TODO get music on a spotify music aggregator
 http://www.tunecore.com/
 
 
-## Hey there,
+### Hey there,
 
 
 - [](Covers)
@@ -210,27 +211,27 @@ cool album art concept https://soundcloud.com/jessica-garson/sets/dj-messica-ars
 
 
 
-# Media
+## Media
 ---
 
 Here are some links to press coverage and other public facing content I've been a part of (in a loose chronological order).
 
 
-## Thanks to CordaCon for hosting my talk on Corda 5's developer preview & kubernetes features
+### Thanks to CordaCon for hosting my talk on Corda 5's developer preview & kubernetes features
 <img src="/assets/img/talks/CC21.jpg" alt="CordaCon 2021 talk on Corda 5 and Kubernetes">
 Link [here](https://www.cordacon.com/agenda/session/630213)
 
 
-## Thanks to Crowd.dev for interviewing me
+### Thanks to Crowd.dev for interviewing me
 <img src="/assets/img/talks/crowd-dev.png" alt="Crowd.dev interview on the developer community at R3">
 Link [here](https://www.crowd.dev/post/why-the-developer-community-is-at-the-heart-of-r3)
 
 
-## Thanks to Hello Decentralized for hosting me to chat about corda
+### Thanks to Hello Decentralized for hosting me to chat about corda
 <img src="/assets/img/talks/decentralization.png" alt="Hello Decentralization talk on Corda">
 Link [here](https://www.crowdcast.io/e/hello-decentralization/28)
 
-## Thanks again to the IEEE at UCF
+### Thanks again to the IEEE at UCF
 I wanted to issue a thanks to the UCF for hosting me to chat with them on how to use software build an analytically structured career and life.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/pgYyhehssvI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -239,32 +240,32 @@ I wanted to issue a thanks to the UCF for hosting me to chat with them on how to
 <img src="/assets/img/talks/ieee_ucf_poster.png" alt="IEEE UCF poster on building an analytically structured career" width="375" height="500">
 
 
-## Harvard University's Tech X Social Impact Summer 2020 Fellowship
+### Harvard University's Tech X Social Impact Summer 2020 Fellowship
 
 I was featured in Harvard's tech for social good fellowship in the summer of 2020. It was a great experience and i'm happy to have been a part.
 
 Link [here](https://medium.com/tech-x-social-impact/announcing-tech-x-social-impact-summer-2020-cohort-81706fdfd88)
 
 
-## Georgia Tech's OMSCS Student Orientation
+### Georgia Tech's OMSCS Student Orientation
 I was one of a few students who were selected to participate in the OMSCS [Student orientation video](https://youtu.be/CsrR4q0em88?list=PLl2dezBNo_Bme8RliCeBnjeK5_KnElfNU&t=97):
 
 [https://youtu.be/CsrR4q0em88?list=PLl2dezBNo_Bme8RliCeBnjeK5_KnElfNU&t=97](https://youtu.be/CsrR4q0em88?list=PLl2dezBNo_Bme8RliCeBnjeK5_KnElfNU&t=97)
 
 
-## BlueSky Business Consulting Leadership Podcast
+### BlueSky Business Consulting Leadership Podcast
 "Team Engagement Podcast Episode #059: "Teams Grow Closer Through Hardship" with David Awad
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QK_23zTGMEQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
-## Tech 4 Justice Newsletter
+### Tech 4 Justice Newsletter
 
 My state laws database was featured in the Internet Bar's Tech 4 Justice Newsletter.
 
 You can see more on that [here](https://github.com/TechForJustice/project-ideas/issues/44)
 
-## DevOpsDays Seattle 2018
+### DevOpsDays Seattle 2018
 
 I was recently at DevOpsDays Seattle to give a talk on building company culture.
 
@@ -274,14 +275,14 @@ You can find my talk here, and the slides are [here](https://web.archive.org/web
 
 
 
-## NPR
+### NPR
 I was on NPR to talk about [Net Neutrality and the recent FCC astroturfing.](http://www.wbur.org/endlessthread/2018/06/15/still-breaking-reddit-net-neutrality).
 
 <iframe width="100%" height="124" scrolling="no" frameborder="no" src="https://player.wbur.org/endlessthread/2018/06/15/still-breaking-reddit-net-neutrality"></iframe>
 
 
 
-## Rutgers 30 under 30
+### Rutgers 30 under 30
 
 I was a featured alumni in the Rutgers 30 under 30! Here's some snippets from that interview.
 
@@ -290,7 +291,7 @@ I was a featured alumni in the Rutgers 30 under 30! Here's some snippets from th
 <iframe width="560" height="315" src="https://www.youtube.com/embed/vMhg2bF8P4g?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 
-## Rutgers USACS Hacker Hour.
+### Rutgers USACS Hacker Hour.
 
 I was brought in by the Rutgers University Student Alliance of Computer Sciences to give an impromptu talk on Operating Systems.
 
@@ -300,7 +301,7 @@ I was brought in by the Rutgers University Student Alliance of Computer Sciences
 <iframe width="560" height="315" src="https://www.youtube.com/embed/uD3AAmoKUFw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
-## College Campus Tour with the IEEE
+### College Campus Tour with the IEEE
 
 I sometimes visit to speak on college campuses around the northeast with the IEEE to talk to students about career building and issues in technology.
 

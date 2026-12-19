@@ -6,6 +6,16 @@ export interface I18nStrings {
   // Site meta
   "site.title": string;
   "site.desc": string;
+  /** <meta name="description"> for the home page and pages without their own (110-160 chars). */
+  "site.metaDesc": string;
+  /** Post list meta description. */
+  "posts.metaDesc": string;
+  /** Appended to posts.metaDesc on paginated pages; {page} and {total} are substituted. */
+  "posts.pageOf": string;
+  /** Single-tag page meta description; {name} is substituted. */
+  "tag.metaDesc": string;
+  /** Tag index meta description. */
+  "tags.metaDesc": string;
 
   // Navigation
   home: string;
@@ -67,6 +77,7 @@ export interface I18nStrings {
   // Footer
   "footer.text": string;
   "footer.privacy": string;
+  "footer.businesses": string;
 
   // Dates
   "date.published": string;

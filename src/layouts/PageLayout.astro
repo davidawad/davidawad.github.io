@@ -22,7 +22,12 @@ const { frontmatter } = Astro.props;
 const isRtl = Astro.url.pathname.startsWith("/ar");
 ---
 
-<Layout title={`${frontmatter.title} | ${SITE.title}`} llmUrl={frontmatter.llmUrl} noindex={frontmatter.noindex}>
+<Layout
+  title={`${frontmatter.title} | ${SITE.title}`}
+  description={frontmatter.description?.trim() || undefined}
+  llmUrl={frontmatter.llmUrl}
+  noindex={frontmatter.noindex}
+>
   <Header />
   <Breadcrumbs />
   <main id="main-content" class:list={["app-layout pb-12", { "text-right": isRtl }]}>

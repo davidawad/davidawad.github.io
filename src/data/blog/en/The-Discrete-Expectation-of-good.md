@@ -23,7 +23,7 @@ For example, a Dice roll is a very concrete example of an event with a discrete 
 
 **“oh, cool”** You say to me, **“But isn’t this is an argument about charity?”** Well that will become clear in a bit.
 
-![](/assets/img/discrete_1.jpeg)
+![A pair of dice](/assets/img/discrete_1.jpeg)
 
 We’ll start with a ‘dice-roll’ to give you an idea of what I mean.
 

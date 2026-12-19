@@ -16,7 +16,7 @@ const posts = await getPostsByLocale("ar");
 const sortedPosts = getSortedPosts(posts);
 ---
 
-<Layout title={`${t("posts")} | ${t("site.title")}`}>
+<Layout title={`${t("posts")} | ${t("site.title")}`} description={t("posts.metaDesc")}>
   <Header activeNav="posts" />
   <Main pageTitle={t("posts")} pageDesc={t("posts.desc")}>
     <ul>

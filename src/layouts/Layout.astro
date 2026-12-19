@@ -3,7 +3,7 @@ import { ClientRouter } from "astro:transitions";
 import GoogleTagManager from "@components/GoogleTagManager.astro";
 import { SITE } from "@config";
 import { SUPPORTED_LOCALES, DEFAULT_LOCALE, LOCALES_TO_LANG } from "@/i18n/config";
-import { stripBaseAndLocale } from "@/i18n/utils";
+import { stripBaseAndLocale, translateFor } from "@/i18n/utils";
 import { computeLocaleAlternates } from "@utils/computeLocaleUrls";
 import { getPostSlugsByLocale, localizedRoutes } from "@utils/localeContext";
 import FloatingEquations from "@components/FloatingEquations.astro";
@@ -70,7 +70,7 @@ export interface Props {
 const {
   title = SITE.title,
   author = SITE.author,
-  description = SITE.desc,
+  description = translateFor(lang)("site.metaDesc"),
   ogImage = SITE.ogImage,
   canonicalURL = new URL(Astro.url.pathname, Astro.site),
   pubDatetime,
@@ -189,6 +189,30 @@ const socialImageURL = new URL(
         <meta
           property="article:modified_time"
           content={modDatetime.toISOString()}
+        />
+      )
+    }
+
+    {/* Article structured data for posts (the only pages that pass pubDatetime). */}
+    {
+      pubDatetime && (
+        <script
+          type="application/ld+json"
+          is:inline
+          set:html={JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: title,
+            description,
+            inLanguage: LOCALES_TO_LANG[currentLocale] ?? lang,
+            url: canonicalURL.toString(),
+            mainEntityOfPage: { "@type": "WebPage", "@id": canonicalURL.toString() },
+            image: socialImageURL,
+            datePublished: pubDatetime.toISOString(),
+            dateModified: (modDatetime ?? pubDatetime).toISOString(),
+            author: { "@type": "Person", name: author, url: SITE.website },
+            publisher: { "@type": "Person", name: SITE.author, url: SITE.website },
+          })}
         />
       )
     }

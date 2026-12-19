@@ -2,6 +2,7 @@
 author: David Awad
 pubDatetime: 2023-11-5T16:38:49Z
 title: Biden's Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence is unconstitutional. 
+metaTitle: "Biden's AI Executive Order Is Unconstitutional"
 postSlug: 11-05-biden-eo-unconstitutional
 featured: true
 draft: false
@@ -10,7 +11,7 @@ tags:
   - computing
   - policy
 ogImage: "/assets/img/aireg_1.png"
-description: "We take a basic lens to the regulations of the Biden Executive Order and outline how it is not constitutional or enforceable under our current understanding of the First Amendment."
+description: "We take a basic lens to the regulations of the Biden Executive Order and outline how it is not constitutional or enforceable under the First Amendment."
 ---
 
 ![image of biden's website title modified](/assets/img/aireg_1.png)

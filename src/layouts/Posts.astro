@@ -8,7 +8,7 @@ import Card from "@components/Card.astro";
 import Pagination from "@components/Pagination.astro";
 import slugify from "@utils/slugify";
 import type { CollectionEntry } from "astro:content";
-import { getRelativeLocalePath } from "@/i18n/utils";
+import { getRelativeLocalePath, translateFor } from "@/i18n/utils";
 
 export interface Props {
   pageNum: number;
@@ -22,9 +22,15 @@ const { pageNum, totalPages, posts } = Astro.props;
 // the page's locale (unprefixed /posts/<slug>-ar URLs do not exist).
 const localePath = (path: string) =>
   getRelativeLocalePath(Astro.currentLocale ?? "en", `${path}/`);
+
+const t = translateFor(Astro.currentLocale ?? "en");
+const metaDescription =
+  totalPages > 1
+    ? `${t("posts.metaDesc")} ${t("posts.pageOf", { page: pageNum, total: totalPages })}`
+    : t("posts.metaDesc");
 ---
 
-<Layout title={`Posts | ${SITE.title}`}>
+<Layout title={`Posts | ${SITE.title}`} description={metaDescription}>
   <Header />
   <Main pageTitle="Posts" pageDesc="All the articles I've posted.">
     <ul>

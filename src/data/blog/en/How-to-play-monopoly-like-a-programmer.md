@@ -115,10 +115,10 @@ So after running our simulator for `100,000` games what are our stats?
 
 Take a look at this spreadsheet; we’ve listed the name of each numbered space on the board along with our calculated information. The frequency percentage has been calculated as the number of times landed on a space divided by the total number of turns in the simulation.
 
-![](/assets/img/mongo_1.png)
+![Spreadsheet of Monopoly board spaces with landing frequency statistics, first half](/assets/img/mongo_1.png)
 First Half of the Monopoly Statistics
 
-![](/assets/img/mongo_2.png)
+![Spreadsheet of Monopoly board spaces with landing frequency statistics, second half](/assets/img/mongo_2.png)
 Second Half of the Monopoly Statistics
 
 ## Storing our data in MongoDB
@@ -135,7 +135,7 @@ Start by making an account on http://mongodb.com/atlas.
 
 Once you’ve done that, you should get a screen that looks like this with no clusters.
 
-![](/assets/img/mongo_3.png)
+![MongoDB Atlas dashboard with no clusters yet](/assets/img/mongo_3.png)
 
 screenshot taken from the actual mongodb blog :)
 
@@ -143,14 +143,14 @@ Go ahead and make your cluster with whatever number instances you want, you can 
 
 > Note: make a note of the admin username and password as you’ll need them to connect in the future.
 
-![](/assets/img/mongo_4.png)
+![Setting up the MongoDB Atlas cluster](/assets/img/mongo_4.png)
 Setting up the mongo cluster
 
 Once you have your cluster, click the connect button on the top right, and configure your whitelist entry to allow connections from anywhere. Hit confirm and we should be all set!
 
 > Note: Even though your database is hosted in the cloud, allowing access from anywhere is incredibly dangerous and you should use more strict rules in production.
 
-![](/assets/img/mongo_5.png)
+![MongoDB Atlas IP access whitelist allowing access from anywhere](/assets/img/mongo_5.png)
 
 Our VERY DANGEROUS security whitelist
 
@@ -164,7 +164,7 @@ Hit the connect button again and take a look through the page; you should see a 
 
 Copy the sample connection command that is templated out for you.
 
-![](/assets/img/mongo_6.png)
+![MongoDB Atlas sample connection command](/assets/img/mongo_6.png)
 copy that command; it’s gold!
 
 ```sh
@@ -185,7 +185,7 @@ Cluster01-shard-0:PRIMARY>
 
 If you can see something like the screen above, you now have access to your database cluster!
 
-![](/assets/img/mongo_7.png)
+![Mongo shell connected to the database cluster](/assets/img/mongo_7.png)
 
 So let’s do some of the basics! (you can read about more of the mongo shell and what it can do here)
 
@@ -222,7 +222,7 @@ You’ll find that this paradigm of choosing a db, selecting a collection and in
 
 And now you’re all set to do anything with your Mongo powered Monopoly Database. Now please enjoy this completely unaltered photo of a walrus wearing a party hat.
 
-![](/assets/img/mongo_8.png)
+![A walrus wearing a party hat](/assets/img/mongo_8.png)
 “The Walrus in Question”
 
 #### So what did we learn here?

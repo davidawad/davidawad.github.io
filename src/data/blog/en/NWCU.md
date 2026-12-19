@@ -8,10 +8,9 @@ draft: false
 tags:
   - school
 ogImage: ""
-description: "My experience going to law school while working two jobs the last 4 years!"
+description: "My experience going to law school while working two jobs the last 4 years! A review of Northwestern California University School of Law and why I went."
 ---
 
-# 
 
 👋  Hey there, after seeing wonderful posts reviewing  other academic programs, there's a shocking lack of content on [Northwestern California University School of Law](https://nwculaw.edu/) where I recently completed my JD 📜. 
 

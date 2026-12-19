@@ -25,7 +25,7 @@ Now in general if you drop a tennis ball in a big hole in the ground it usually 
 
 So you might get some sort of curve of changing probability that looks like this, where x=0 is the center of the hole and the further out you go, the lower the probability gets.
 
-![](/assets/img/ml_1.png)
+![Probability curve peaking at x=0 and falling off with distance from the center](/assets/img/ml_1.png)
 
 <div id="commentable-area">
 

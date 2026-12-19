@@ -13,7 +13,7 @@ ogImage: "/assets/img/gpu_lonestar.jpeg"
 description: "Here we tackle the core of the arguments for regulating AI and establish that they're immoral, impractial, illegal and only serve to hurt the United States."
 ---
 
-![](/assets/img/gpu_lonestar.jpeg)
+![Graphics card under a lone star with the words Come and Take It](/assets/img/gpu_lonestar.jpeg)
 
 This article is my definitive outline on why the domestic regulation of artificial intelligence is one of the worst policy ideas of the last decade, and why this specific Executive Order from the Biden administration is unconstitutional.
 
@@ -221,7 +221,7 @@ They're not afraid for their safety. They're afraid of more tools and knowledge 
 
 And finally, just to prove the point; 
 
-![](/assets/img/aireg_2.png)
+![GPT-4 chat answering that it cannot end civilization](/assets/img/aireg_2.png)
 
 And there you have it, no one is getting killed by a graphics card.
 

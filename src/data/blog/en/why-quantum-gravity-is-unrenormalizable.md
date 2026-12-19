@@ -11,7 +11,7 @@ tags:
   - general relativity
   - mathematics
 ogImage: ""
-description: "The mathematics of why integrating graviton momenta from zero to infinity produces infinities that cannot be absorbed by a finite set of counterterms — and why this is a fundamental, structural problem."
+description: "The mathematics of why integrating graviton momenta from zero to infinity produces infinities that cannot be absorbed by a finite set of counterterms."
 ---
 
 This problem is very annoying, As a non-theoretical physicist I didn't even know HOW to ask the question that I wanted to answer here.

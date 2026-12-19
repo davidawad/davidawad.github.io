@@ -1,6 +1,7 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "businesses"
+description: "Businesses David Awad has started, or at least attempted, with a short note on each venture, what it set out to do and where it stands today."
 ---
 
 This page contains some basic information on businesses I've started (or at least attempted!)

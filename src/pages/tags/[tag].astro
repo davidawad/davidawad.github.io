@@ -10,6 +10,7 @@ import getPostsByTag from "@utils/getPostsByTag";
 import slugify from "@utils/slugify";
 import { getPostsByLocale } from "@utils/posts";
 import { SITE } from "@config";
+import { translateFor } from "@/i18n/utils";
 
 export interface Props {
   post: CollectionEntry<"blog">;
@@ -36,7 +37,10 @@ const posts = await getPostsByLocale("en", { draft: false });
 const tagPosts = getPostsByTag(posts, tag);
 ---
 
-<Layout title={`Tag:${tag} | ${SITE.title}`}>
+<Layout
+  title={`Tag:${tag} | ${SITE.title}`}
+  description={translateFor("en")("tag.metaDesc", { name: tag })}
+>
   <Header activeNav={`${tag}`} />
   <Main
     pageTitle={`Tag:${tag}`}

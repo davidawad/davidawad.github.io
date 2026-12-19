@@ -81,7 +81,7 @@ You'll also need to know that light bends when traveling through a gravitational
 
 Imagine you're traveling in a windowless room that's accelerating upward at the speed $g$. If you shoot a laser horizontally across the room you would expect it to land at the same height on the other side of the room. Now of course light travels forward and if the windowless room is accelerating we observe something different. As time moves forward and the room moves upwards, the landing height will become lower and lower by the time the light reaches the other end.
 
-![](/assets/img/relativity/ex_1.png)
+![Diagram of a laser shot across an upward-accelerating windowless room](/assets/img/relativity/ex_1.png)
 
 > The first of what is sure to be many diagrams in this blog post.
 
@@ -113,7 +113,7 @@ Einstein believed that this was the marble moving along the shortest path in cur
 
 He went on to argue that the same thing was happening on the planetary scale as well. That the earth is rolling along what is really a straight line in curved spacetime around the "disturbance" caused by the mass of the sun.
 
-![](/assets/img/relativity/rubber.jpg)
+![A mass curving a stretched rubber sheet, an analogy for curved spacetime](/assets/img/relativity/rubber.jpg)
 
 > note: when we say spacetime here, what we're referring to is 3 dimensional space coupled with time.
 >
@@ -281,7 +281,7 @@ Now a tensor could be thought of as a combination of vectors **where there is a 
 
 Imagine the example of a block being pushed by a force:
 
-<div style="text-align:center"><img src ="/assets/img/relativity/ex_2.png"/></div>
+<div style="text-align:center"><img src="/assets/img/relativity/ex_2.png" alt="A block being pushed by a force"/></div>
 
 > try to ignore that weird angle bend in the image i'm trying my best here.
 
@@ -342,7 +342,7 @@ $$ T*{mn}(y) = \sum_rs \frac{\partial x^r }{ \partial y^m} \frac{\partial x^s}{ 
 
 Now we've come a long way talking about a lot of stuff that's not the metric tensor. Like most physics textbooks we're going to continue that trend by taking yet another look at the justin beiber of philosphers, that's right. The mac daddy pythagorean theorem. Like good physicists we'll draw a fun diagram and apply what we know to arrive at something we don't. Afterwards, again like most physics students we'll think we understand it after reading it and then fail to reproduce it in the future.
 
-<div style="text-align:center"><img src ="/assets/img/relativity/ex_3.png"/></div>
+<div style="text-align:center"><img src="/assets/img/relativity/ex_3.png" alt="Right triangle with legs dx1 and dx2 and hypotenuse ds"/></div>
 
 Let's examine this example triangle. Obviously the variable names for the lengths of the sides are completely coincidental.
 
@@ -396,7 +396,7 @@ Like most physics courses, we've barely said anything about physics for about 10
 
 To understand what the metric tensor _is_ let's look at the original sinetist (heh), pimp daddy pythagoras just one more time.
 
-<div style="text-align:center"><img src ="/assets/img/relativity/ex_3.png"/></div>
+<div style="text-align:center"><img src="/assets/img/relativity/ex_3.png" alt="Right triangle with legs dx1 and dx2 and hypotenuse ds"/></div>
 
 $$ ds^2 = {dx^1}^2 + {dx^2}^2 $$
 
@@ -616,7 +616,7 @@ Thus, $g_{0 0} = 2 \phi + C$
 
 Let's continue this argument by making a series of auxillary points that will become clearer after we're done (Classic ~~jerk~~ physicist move). Let's imagine we've placed a test mass $m$ at a certain distance $r_p$ out from the center of a planet with mass $M$.
 
-![](https://www.tutorialspoint.com/cosmology/images/conjunction.jpg)
+![Test mass placed at a distance from a larger mass](https://www.tutorialspoint.com/cosmology/images/conjunction.jpg)
 
 Now according to newtownian gravitation this is what we have:
 
@@ -735,7 +735,7 @@ For example $T_{0}{0}$ is just the time component of the [stress energy momentum
 
 Here's a good diagram that shows how the tensor contains information about various different aspects of spacetime.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/StressEnergyTensor_contravariant.svg/472px-StressEnergyTensor_contravariant.svg.png)
+![Components of the stress-energy tensor](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/StressEnergyTensor_contravariant.svg/472px-StressEnergyTensor_contravariant.svg.png)
 
 It is sort of like units of Energy per unit volume.
 

@@ -1,6 +1,7 @@
 ---
 layout: ../layouts/PageLayout.astro
 title: "Privacy"
+description: "What davidaw.ad measures and why: the Google Tag Manager and analytics tags it runs, the cookies they set, data retention, and how to opt out."
 ---
 
 _Last updated: December 2, 2026_

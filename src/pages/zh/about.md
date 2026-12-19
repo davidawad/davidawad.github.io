@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/PageLayout.astro
 title: "公开信"
+description: "大卫·阿瓦德的一封公开信：一位从工程师转为投资人再成为律师的埃及裔美国人，他现在在做什么，以及他的职业简介。"
 ---
 
 你好，我是 David。
