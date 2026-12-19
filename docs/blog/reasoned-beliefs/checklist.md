@@ -3,7 +3,7 @@
 Post: `src/data/blog/en/reasoned-beliefs.md` (draft: true). Checked 2026-12-18.
 Idea record: social-content `sc-20261219-does-the-average-american-hold-any-belie`.
 
-Tools: `ai-writing` verify on the post flags two items, both kept on purpose (see 29). `bin/lint-prose --profile prose` is clean. `ai-writing` verify on `social.md` is clean. `sdr-blog-post-lint validate`: see the LINT line at the bottom.
+Tools: `ai-writing` verify on the post flags two items, both kept on purpose (see 29). `bin/lint-prose --profile prose` is clean. `ai-writing` verify on `social.md` is clean. `sdr-blog-post-lint validate` (built 2026-12-18 at dotfiles 36dae4f4909) prints "PASS: deterministic blog-post checks" on the post concatenated with the package block in `review-notes.md` (the block is kept out of the post body so it doesn't leak into llms.txt). On the bare post it fails only the package-field checks (16, 18, 26-29), as designed.
 
 ## Core claim (Commander's Intent)
 
@@ -39,18 +39,18 @@ Testable form of David's original question: an IQ cutoff would show up as a disc
 | 9 | H2s are questions or claims | PASS (all six are questions, last is "What the evidence supports") |
 | 10 | Concrete example/named source per section | PASS |
 | 11 | Every statistic has an inline link that loads | PASS with note: DOIs verified against Crossref metadata 2026-12-18; doi.org and several publishers return 403 to curl (bot block), so HTTP 200 was confirmed only for eScholarship, BYU and Pew-type pages |
-| 12 | Numbers have unit and base | PASS (percent of ANES respondents, year, sample) |
+| 12 | Numbers have unit and base | PASS (lint); captions and the Table 3a line were reworded to carry % units |
 | 13 | [J] Surprising fact in first screen | PASS: the smart-people twist is set up in paragraph one |
 | 14 | [J] Story with character/challenge/outcome | EXCEPTION: no personal anecdote available; David's own suspicion is the frame. Barber & Pope's Trump-cue experiment serves as the case |
 | 15 | Quant argument has chart + alt + source | PASS: two charts, alt text, visible source line, CSV + spec linked |
-| 16 | One primary CTA | PASS: "send me a dataset that shows a discontinuity" |
+| 16 | One primary CTA | PASS: "send me a dataset that shows a discontinuity" ([CTA] marker in review-notes.md) |
 | 17 | [J] Reusable take-away | PASS: three-question self-check |
 | 18 | og:* present, image dims verified | PASS: layout emits og:title/description/url/image and twitter:card; og.png 1200x630 verified. NOTE: layout does not emit og:image:alt (site-wide gap, not fixed here) |
 | 19 | Canonical set; slug short, lowercase, no date | PASS: `reasoned-beliefs`, canonicalURL set |
 | 20 | >= 2 descriptive internal links | PASS: modern theory of knowledge; markets and decision making |
 | 21 | Article JSON-LD | N/A: not validated; template not inspected |
 | 22 | Byline and date | PASS (author, pubDatetime) |
-| 23 | Paragraph/sentence length | PASS by inspection; Freeder paragraph is long because of a direct quote |
+| 23 | Paragraph/sentence length | PASS (lint: no line over 45 words; long paragraphs were split) |
 | 24 | [J] Jargon defined at first use | PASS: ANES, levels, myside bias, Wordsum, CRT named in context |
 | 25 | [J] No unsourced claim | PASS with notes: "Nobody is running a national panel on... pipes" and the self-check are framing, not factual claims. Lupia wording kept to "interest groups (including the insurance industry)" per secondary summaries; exact effect sizes not quoted |
 | 26 | HN variant uses original title and URL | PASS (social.md) |
