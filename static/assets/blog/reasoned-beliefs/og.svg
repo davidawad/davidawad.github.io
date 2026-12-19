@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fbfbfa"/>
+  <text x="70" y="120" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#111">Do Americans reason their</text>
+  <text x="70" y="190" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#111">way to their beliefs?</text>
+  <text x="70" y="260" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#444">2016 ANES respondents describing parties and candidates:</text>
+  <rect x="70" y="300" width="403" height="110" fill="#1f6f8b"/>
+  <rect x="473" y="300" width="657" height="110" fill="#c7cfd6"/>
+  <text x="90" y="372" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">38% policy</text>
+  <text x="493" y="372" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#222">62% groups, the times, or nothing</text>
+  <text x="70" y="480" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#444">No IQ cutoff in the data. Smart people just argue better.</text>
+  <text x="70" y="580" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#666">davidaw.ad  ·  Source: Wattenberg (2019), coded ANES open-ended responses</text>
+</svg>

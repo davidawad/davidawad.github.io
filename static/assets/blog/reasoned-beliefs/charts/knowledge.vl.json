@@ -1,0 +1,65 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Sophistication is a slope, not a cliff",
+    "subtitle": [
+      "Mean percent correct on ANES political knowledge items by level of conceptualization, 2008-2016",
+      "Source: Wattenberg (2019), UC Irvine CSD working paper, Table 3a. Accessed 2026-12-18."
+    ],
+    "anchor": "start"
+  },
+  "description": "Horizontal bars of mean percent correct on factual political knowledge questions in the 2008 to 2016 American National Election Studies, by level of conceptualization: concept ideologues 62, policy wonks 56, group benefits 41, nature of the times 35, no issue content 27. The decline is gradual with no single break point. Source: Wattenberg 2019, Table 3a.",
+  "width": 560,
+  "height": 220,
+  "data": {
+    "url": "../data/knowledge.csv"
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#1f6f8b"
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 4
+      },
+      "encoding": {
+        "text": {
+          "field": "pct_correct",
+          "type": "quantitative",
+          "format": "d"
+        }
+      }
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "level",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "order"
+      }
+    },
+    "x": {
+      "field": "pct_correct",
+      "type": "quantitative",
+      "title": "Mean percent correct",
+      "scale": {
+        "domain": [
+          0,
+          100
+        ]
+      }
+    }
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

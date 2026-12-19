@@ -1,0 +1,95 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Most Americans don't describe politics in terms of policy",
+    "subtitle": [
+      "Share of ANES respondents by Converse level of conceptualization, entire sample (years sum to 100 +/- 1 from rounding)",
+      "Source: Wattenberg (2019), UC Irvine CSD working paper, Table 1. Accessed 2026-12-18."
+    ],
+    "anchor": "start"
+  },
+  "description": "Stacked bars for 1980, 1984, 1988, 2000, 2008, 2012 and 2016 showing the share of American National Election Study respondents in each of Converse's levels of conceptualization. Ideologues or policy wonks rise from 23 percent in 1980 to 38 percent in 2016; the other 62 percent in 2016 talk about parties and candidates in terms of group benefits (30), the nature of the times (16), or with no issue content at all (16). Source: Wattenberg 2019, Table 1.",
+  "width": 560,
+  "height": 300,
+  "data": {
+    "url": "../data/levels.csv"
+  },
+  "transform": [
+    {
+      "calculate": "toString(datum.year)",
+      "as": "yr"
+    }
+  ],
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "x": {
+      "field": "yr",
+      "type": "ordinal",
+      "title": "ANES survey year",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "pct",
+      "type": "quantitative",
+      "stack": "zero",
+      "title": "Percent of respondents",
+      "scale": {
+        "domain": [
+          0,
+          101
+        ],
+        "nice": false
+      }
+    },
+    "color": {
+      "field": "level",
+      "type": "nominal",
+      "title": "Level",
+      "sort": [
+        "Ideologue or policy wonk",
+        "Group benefits",
+        "Nature of the times",
+        "No issue content"
+      ],
+      "scale": {
+        "range": [
+          "#1f6f8b",
+          "#99a8b2",
+          "#c7cfd6",
+          "#e6e9ec"
+        ]
+      },
+      "legend": {
+        "orient": "bottom",
+        "columns": 2
+      }
+    },
+    "order": {
+      "field": "order",
+      "type": "quantitative"
+    },
+    "tooltip": [
+      {
+        "field": "yr",
+        "title": "Year"
+      },
+      {
+        "field": "level",
+        "title": "Level"
+      },
+      {
+        "field": "pct",
+        "title": "Percent"
+      }
+    ]
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}
