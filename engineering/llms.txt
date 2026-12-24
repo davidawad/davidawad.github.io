@@ -1,0 +1,322 @@
+# Engineering — David Awad
+
+**URL:** https://davidaw.ad/engineering
+**LLM version:** https://davidaw.ad/engineering/llms.txt
+
+Selected software, machine-learning, embedded, and legal-tech projects.
+
+---
+## nasa-power-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/nasa-power-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:02:49Z))
+Read daily temperature, rain and sunlight for any point on Earth from NASA POWER in Rust, with no API key.
+
+## usgs-earthquakes-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/usgs-earthquakes-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:02:34Z))
+Count earthquakes near any point, and find the strongest or latest one, from Rust with no API key.
+
+## hud-user-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/hud-user-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:02:17Z))
+Read HUD Fair Market Rents, income limits and ZIP code crosswalks from Rust with a free token.
+
+## openfec-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/openfec-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:01:59Z))
+Total US campaign contributions by ZIP code or state, split by party, from the Federal Election Commission in Rust.
+
+## fbi-cde-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/fbi-cde-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:01:42Z))
+Read FBI crime rates, police agencies and hate-crime counts by US state from Rust.
+
+## cms-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/cms-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:01:21Z))
+Read Medicare spending, use and opioid prescribing by state or county from data.cms.gov in Rust with no API key.
+
+## irs-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/irs-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:01:05Z))
+Read IRS income by ZIP code, county-to-county migration and the tax-exempt organization files from Rust with no API key.
+
+## epa-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/epa-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:00:46Z))
+Read EPA toxic releases, Superfund sites and measured air quality for a US place from Rust.
+
+## fema-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/fema-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:00:28Z))
+Read OpenFEMA disaster, flood-insurance and grant data, and FEMA's public map layers, from Rust with no API key.
+
+## eurostat-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/eurostat-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T23:00:10Z))
+Read any Eurostat dataset from Rust, and find which European region a coordinate falls in, with no API key.
+
+## who-gho-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/who-gho-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T22:59:53Z))
+Read any World Health Organization Global Health Observatory indicator from Rust with no API key.
+
+## worldbank-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/worldbank-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T22:59:37Z))
+Read any World Bank indicator, for any country, and its poverty and inequality figures from Rust with no API key.
+
+## census-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/census-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T22:59:21Z))
+Read the American Community Survey and Business Dynamics Statistics from the US Census Bureau in Rust, with margins of error kept.
+
+## bea-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/bea-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T22:59:05Z))
+Read US regional income and GDP, plus the successive estimates of national GDP since 2002, from the Bureau of Economic Analysis in Rust.
+
+## bls-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/bls-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T22:58:44Z))
+Read US jobs, unemployment, wage and price series from the Bureau of Labor Statistics as Rust values, with or without an API key.
+
+## usaspending-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/usaspending-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T13:11:01Z))
+Query US federal spending from Rust or the command line: all 181 USAspending.gov endpoints, typed, with no API key.
+
+## warn-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/warn-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:53:32Z))
+Read US mass-layoff notices (WARN Act) from many states as typed Rust records.
+
+## ucdp-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/ucdp-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:53:14Z))
+Read the Uppsala Conflict Data Program's armed-conflict events from Rust: the yearly dataset and each monthly update.
+
+## publicnode-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/publicnode-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:52:45Z))
+Find the largest Ethereum transfers in the latest blocks, in dollars, from Rust with no API key.
+
+## portwatch-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/portwatch-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:52:24Z))
+See how many ships pass each of the world's chokepoints, and how that compares with last year, from Rust.
+
+## mempool-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/mempool-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:52:01Z))
+Find the largest Bitcoin transfers in the latest blocks, in dollars, from Rust with no API key.
+
+## gdelt-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/gdelt-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:51:39Z))
+Search the world's news with GDELT from Rust: article lists and daily volume or tone timelines, paced to the published limit.
+
+## feed-client-rs — 2026 [tool] — published 2026-12-24 (https://github.com/davidawad/feed-client-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-24T12:51:19Z))
+Fetch any RSS or Atom feed politely from Rust: conditional requests, retries and an optional cache.
+
+## gridstatus-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/gridstatus-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T09:00:25Z))
+Query Grid Status, one API for every major North American power market, from Rust.
+
+## eia-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/eia-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T09:00:17Z))
+Query any U.S. Energy Information Administration dataset from Rust, with typed helpers for the hourly electric grid.
+
+## aeso-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/aeso-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T09:00:09Z))
+Read Alberta's power prices, load and generation from the AESO API as typed Rust records.
+
+## ieso-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/ieso-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T09:00:02Z))
+Read Ontario's power prices, demand and generation from Rust with no API key.
+
+## spp-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/spp-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:55Z))
+Read Southwest Power Pool prices, load and generation mix from Rust with no account.
+
+## isone-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/isone-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:48Z))
+Read New England's wholesale power prices, load and fuel mix from Rust with no API key.
+
+## nyiso-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/nyiso-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:41Z))
+Read New York's wholesale power prices, load and fuel mix from Rust with no API key.
+
+## caiso-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/caiso-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:33Z))
+Read California's wholesale power prices, demand and fuel mix from Rust with no API key.
+
+## pjm-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/pjm-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:25Z))
+Read PJM's wholesale power prices, load and generation as typed Rust records.
+
+## ercot-rs — 2026 [tool] — published 2026-12-23 (https://github.com/davidawad/ercot-rs) (date: first GitHub release published_at (v0.1.0, 2026-12-23T08:59:18Z))
+Read Texas power prices, load and generation from ERCOT as typed Rust records.
+
+## OSS Poker, OSS Pool and Market Suits — 2026 [game] — published 2026-12-23 (https://github.com/davidawad/oss-cards) (date: first GitHub release published_at (figgie-v0.3.0, 2026-12-23T05:47:50Z))
+Three offline games from one Flutter codebase: poker with CPU players and a built-in solver, pool with real ball physics and a locker of cues and tables, and an independent version of Figgie, the card trading game.
+
+## noaa-rs — 2026 [tool] — published 2026-12-08 (https://github.com/davidawad/noaa-rs) (date: GitHub PublicEvent (2026-12-08T09:12:51Z))
+Call 169 NOAA endpoints (weather, tides, rivers, climate, space weather, buoys) from Rust or the command line.
+
+## miso-rs — 2026 [tool] — published 2026-12-08 (https://github.com/davidawad/miso-rs) (date: GitHub PublicEvent (2026-12-08T09:12:46Z))
+Read power prices, load and generation from MISO, the grid operator for much of the central United States, as typed Rust records.
+
+## statsapi — 2026 [tool] — published 2026-11-22 (https://github.com/davidawad/statsapi) (date: first GitHub release published_at)
+Typed Rust clients for 70 public data sources in one workspace (CDC WONDER, HMDA, NAEP, FCC broadband, ReliefWeb, V-Dem, the National Archives and more), with an offline showcase for every client. The best-known ones now have repositories of their own.
+
+## Oats Meetings — 2026 [tool] — published 2026-11-16 (https://github.com/davidawad/oats-meetings-rs) (date: first GitHub release published_at (v0.1.0, 2026-11-16T05:56:15Z))
+Local private meeting recorder and transcriber with LLM notes in a themeable Rust/GPUI app.
+
+## neomacs (contributor) — 2026 [tool] — published 2026-11-11 (https://github.com/eval-exec/neomacs) (date: eval-exec/neomacs#712 merged_at)
+Upstream contributor to neomacs, the Rust rewrite of Emacs: emacsclient-style terminal frames now resize with their window (#712, follow-up #734).
+
+## docx-suggest — 2026 [tool] — published 2026-11-01 (https://github.com/davidawad/docx-suggest) (date: first GitHub release published_at (v0.1.0))
+Turn any two drafts (docx/md/org) into a Word suggestions copy: tracked changes plus linked comments.
+
+## fpml-rs — 2026 [tool] — published 2026-10-30 (https://github.com/davidawad/fpml-rs) (date: first GitHub release published_at)
+Typed Rust bindings for FpML credit default swap confirmations: parse ISDA's XML into real types, read the headline terms, and write it back without silently dropping elements.
+
+## cftc-rs — 2026 [tool] — published 2026-10-29 (https://github.com/davidawad/cftc-rs) (date: first GitHub release published_at)
+Read the CDS market from the free DTCC public swap tape: any date range, typed trades, daily spread series per company or index, and bond-to-ticker mapping (Rust library and CLI).
+
+## hetzner-rs — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/hetzner-rs) (date: first GitHub release published_at)
+Rust client for the Hetzner Cloud API, generated from the official OpenAPI spec, with a blocking shim, idempotent-only retry and secret redaction.
+
+## ubicloud-rs — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/ubicloud-rs) (date: first GitHub release published_at)
+Rust client for the Ubicloud API, generated from the official OpenAPI spec with a blocking shim, retry backoff and secret redaction.
+
+## whatsapp-link — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/whatsapp-link-rs) (date: GitHub repository made public)
+Rust library and CLI that links a WhatsApp account and reads and sends messages by driving wuzapi over stdio JSON-RPC.
+
+## slack-impersona — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/slack-impersona-rs) (date: GitHub repository made public)
+Rust client and CLI for Slack's Web API that authenticates with a browser session's token and cookie instead of a registered Slack app.
+
+## finance-rs — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/finance-rs) (date: first GitHub release published_at)
+Composable financial math for Rust: TVM, XIRR/XNPV, day counts, amortization, portfolio metrics, real estate, venture and fund waterfalls, fixed income.
+
+## kd-library-tooling — 2026 [tool] — published 2026-10-27 (https://github.com/davidawad/kd-library-tooling) (date: first GitHub release published_at)
+kb-root: resolves a knowledge base's configured directories and checks their paths stay consistent.
+
+## wherebox-cli — 2026 [tool] — published 2026-10-26 (https://github.com/davidawad/wherebox-cli) (date: first GitHub release published_at)
+Command-line home inventory: what you own, where it is and what it is worth, in one encrypted local database per property, with Homebox CSV import and export.
+
+## bm — 2026 [tool] — published 2026-10-26 (https://github.com/davidawad/bm) (date: first GitHub release published_at (v0.1.0, 2026-10-26T04:59:28Z))
+Browser-independent bookmark store in Bend 2: pulls and merges bookmarks from any browser, keeps folders, classifies new ones, exports csv, json, toon and html.
+
+## cswap-bend — 2026 [tool] — published 2026-10-26 (https://github.com/davidawad/cswap-bend) (date: first GitHub release published_at)
+claude-swap rewritten in Bend 2: keeps several Claude Code accounts, reads each one's 5-hour and 7-day usage, and switches the active login before one runs out.
+
+## bend-toon — 2026 [tool] — published 2026-10-26 (https://github.com/davidawad/bend-toon) (date: first GitHub release published_at)
+TOON (spec v3.3) encoder and decoder for Bend 2; passes all 389 conformance cases (written in Bend).
+
+## bend-lint-rules — 2026 [tool] — published 2026-10-24 (https://github.com/davidawad/bend-lint-rules) (date: first GitHub release published_at (v0.1.0, 2026-10-24T08:36:08Z))
+Lint rules for Bend 2 programs: dead defs, call-graph fan-in and fan-out, and cyclomatic and cognitive complexity, for the official bend-lint.
+
+## bend-semver-checks — 2026 [tool] — published 2026-10-24 (https://github.com/davidawad/bend-semver-checks) (date: first GitHub release published_at)
+cargo-semver-checks for Bend 2: diffs two versions of a LAWS.bend and flags removed or weakened laws (written in Bend).
+
+## hx-highlight — 2026 [tool] — published 2026-10-14 (https://github.com/davidawad/hx-highlight) (date: first GitHub release published_at)
+Syntax highlighting for contract-defined terms in the Helix editor.
+
+## health-cli — 2026 [tool] — published 2026-10-14 (https://github.com/davidawad/health-cli) (date: first GitHub release published_at)
+health data store + workbook generator
+
+## formbook — 2026 [legal-tech] — published 2026-10-14 (https://github.com/davidawad/formbook) (date: first GitHub release published_at)
+Open collection of court-filing templates written in Typst; each template takes Markdown with a YAML header and is organized by court and document type.
+
+## snaptrade-rs — 2026 [tool] — published 2026-10-12 (https://github.com/davidawad/snaptrade-rs) (date: GitHub repository created_at (public repo))
+Unofficial, strongly typed Rust client for the SnapTrade brokerage-aggregation API (signed requests, typed models, pagination, backoff; trading behind an off-by-default feature)
+
+## condorcet — 2026 [tool] — published 2026-10-11 (https://github.com/davidawad/condorcet) (date: GitHub repository created_at (public repo))
+Fact-composition engine: SAT core, weighted model counting, Dung argumentation, JSON-declared composers
+
+## shelfmark — 2026 [tool] — published 2026-10-11 (https://github.com/davidawad/shelfmark) (date: GitHub repository created_at (public repo))
+Open classification schemes for personal libraries, and a benchmark for scoring them
+
+## health-charts.el — 2026 [tool] — published 2026-10-07 (https://github.com/davidawad/health-charts.el) (date: first GitHub release published_at)
+Health and biomarker charts and Org reports in Emacs (Vega-Lite and gnuplot)
+
+## financial-charts.el — 2026 [tool] — published 2026-10-07 (https://github.com/davidawad/financial-charts.el) (date: first GitHub release published_at)
+Financial charts in Emacs: candlesticks, area, line, sparkline, option payoff and P/L bars as unicode text or SVG, from plain Lisp data. Validate/explain/describe API and a JSON CLI.
+
+## eas.el — 2026 [tool] — published 2026-10-06 (https://github.com/davidawad/eas.el) (date: first GitHub release published_at)
+eas.el: an Emacs-native, interactive, agent-drivable chart engine (Vega-Lite subset, SVG + terminal text)
+
+## genome-cli — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/genome-cli) (date: first GitHub release published_at)
+Personal genomic data CLI: 23andMe/Ancestry array exports, whole-genome VCF and FASTQ, encrypted at rest
+
+## genetics.el — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/genetics.el) (date: GitHub repository created_at (public repo))
+Emacs package for consumer genetics raw data: 23andMe/Ancestry/MyHeritage/FTDNA exports, whole-genome VCFs and FASTQ via genome-cli
+
+## fastq-mode — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/fastq-mode) (date: GitHub repository created_at (public repo))
+Fast FASTQ viewer for Emacs: streaming .fastq.gz, base and quality coloring, Phred at point, stats
+
+## whatsapp-link-rs — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/whatsapp-link-rs) (date: GitHub repository created_at (public repo))
+Link a WhatsApp account and read and send messages from Rust, by driving wuzapi over stdio JSON-RPC
+
+## slack-impersona-rs — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/slack-impersona-rs) (date: GitHub repository created_at (public repo))
+Rust library and CLI for Slack's Web API as a signed-in user (xoxc token + d cookie); read-only by default, no Slack app
+
+## Seshat — 2026 [tool] — published 2026-10-05 (https://github.com/davidawad/Seshat) (date: first GitHub release published_at (launch-video))
+Open Source Cloud-hosted Quizlet alt. 
+
+## etm — 2026 [tool] — published 2026-10-04 (https://github.com/davidawad/etm) (date: GitHub repository created_at (public repo))
+Drive a running Emacs from outside: workspaces, panes and terminals as JSON verbs (ntm/tmux robot mode, for Emacs)
+
+## biomarker-cli — 2026 [tool] — published 2026-10-04 (https://github.com/davidawad/biomarker-cli) (date: first GitHub release published_at)
+A command-line tool for storing biomarker data and generating health reports.
+
+## edgar.el — 2026 [tool] — published 2026-10-01 (https://github.com/davidawad/edgar.el) (date: GitHub repository created_at (public repo))
+Read SEC EDGAR filings in Emacs (requires xbrl.el)
+
+## xbrl.el — 2026 [tool] — published 2026-10-01 (https://github.com/davidawad/xbrl.el) (date: GitHub repository created_at (public repo))
+SEC XBRL financial facts for Emacs (data.sec.gov JSON APIs)
+
+## litgraph — 2026 [legal-tech] — published 2026-09-29 (https://github.com/davidawad/litgraph) (date: first GitHub release published_at)
+Litigation procedure graphs as stochastic games: compose forums, custom cost/utility functions, solve, simulate (Rust)
+
+## schwab-broker.el — 2026 [tool] — published 2026-09-28 (https://github.com/davidawad/schwab-broker.el) (date: GitHub repository created_at (public repo))
+Pure-Elisp, read-only client for the Charles Schwab Trader & Market Data APIs
+
+## alpaca-broker.el — 2026 [tool] — published 2026-09-28 (https://github.com/davidawad/alpaca-broker.el) (date: GitHub repository created_at (public repo))
+Pure-Elisp, read-only client for the Alpaca Markets API (market data, account, positions)
+
+## helix-bend — 2026 [tool] — published 2026-09-21 (https://github.com/davidawad/helix-bend) (date: GitHub repository created_at (public repo))
+Bend 2 support for the Helix editor: language entry, highlight queries, and an install script (Helix has no plugin system)
+
+## tree-sitter-bend2 — 2026 [tool] — published 2026-09-21 (https://github.com/davidawad/tree-sitter-bend2) (date: GitHub repository created_at (public repo))
+Tree-sitter grammar for Bend 2 (bendlang/bend) — vendored by Helix, nvim-treesitter, and bend.vim
+
+## bend.vim — 2026 [tool] — published 2026-09-21 (https://github.com/davidawad/bend.vim) (date: GitHub repository created_at (public repo))
+Tree-sitter grammar for Bend 2, plus a Vim/Neovim plugin (classic syntax layer for both, tree-sitter highlighting for Neovim)
+
+## bend-mode.el — 2026 [tool] — published 2026-09-20 (https://github.com/davidawad/bend-mode.el) (date: GitHub repository created_at (public repo))
+Emacs major mode for Bend 2 (bendlang/bend): syntax highlighting, indentation, Eglot formatting, and Flymake diagnostics.
+
+## chwrite — 2026 [tool] — published 2026-08-10 (https://github.com/davidawad/chwrite) (date: GitHub repository created_at (public repo))
+Flexible file-write lock so coding agents can't write sensitive code. Configure once and self-installs on clone. 
+
+## oil-cop — 2026 [tool] — published 2026-08-05 (https://github.com/davidawad/oil-cop) (date: first GitHub release published_at)
+Color-coded visibility CLI for Gas City stacks (rigs, agents, bead queues)
+
+## mayor-correspondence — 2026 [tool] — published 2026-08-02 (https://github.com/davidawad/mayor-correspondence) (date: GitHub repository created_at (public repo))
+allows you to chat with the mayor of gastown on multiple chat platforms
+
+## DW3 Cardbattle — 2026 [game] — published 2026-07-26 (https://gitlab.com/davidawad/DW3-Cardbattle) (date: GitLab project created_at (public project))
+A collectible card battle game built around the DW3 setting.
+
+## docdiff — 2026 [legal-tech] — published 2026-06-13 (https://github.com/davidawad/docdiff) (date: GitLab project created_at (public mirror))
+Compare document revisions and surface meaningful textual changes.
+
+## Civ Pro: The Gathering — 2026 [legal-tech] (https://civ-pro-the-gathering-97ee4c.gitlab.io/drill/ | https://civ-pro-the-gathering-97ee4c.gitlab.io/drill/)
+Papers, Please for the Federal Rules of Civil Procedure — drill litigation situations, get sanctioned by rule and subsection when you blow one.
+
+## Contract Variable Highlighter — 2024 [legal-tech]
+VS Code-style highlighter that finds and color-codes every defined term in a contract so lawyers can spot drafting errors.
+
+## TISLA Student Loan FAQ — 2021 [legal-tech] (https://github.com/davidawad/TISLA_FAQ)
+Open-source student loan FAQ for the Institute of Student Loan Advisors.
+
+## thoth — 2020 [tool] (https://github.com/DavidAwad/thoth)
+Terminal-based note-taking with markdown-rendered preview.
+
+## Read-Between-The-Lines — 2018 [legal-tech] (https://github.com/DavidAwad/Read-Between-The-Lines)
+NLP tool that diffs two versions of a contract and surfaces the meaningful changes.
+
+## capstone — 2018 [ml] (https://github.com/DavidAwad/capstone)
+Self-driving car capstone — full ROS stack, perception + planning + control.
+
+## traffic-sign-classifier — 2017 [ml] (https://github.com/DavidAwad/traffic-sign-classifier)
+Deep CNN that classifies German traffic signs — Udacity self-driving car nanodegree.
+
+## lane-detection — 2017 [ml] (https://github.com/DavidAwad/lane-detection)
+OpenCV pipeline that detects lane lines from a forward-facing dashcam feed.
+
+## Behavioral-Cloning — 2017 [ml] (https://github.com/DavidAwad/Behavioral-Cloning)
+End-to-end neural net that learns to steer a car from front-camera frames alone.
+
+## hi.rd — 2017 [web] (https://github.com/DavidAwad/hi.rd)
+Tiny URL shortener with click analytics.
+
+## vehicle-detection — 2017 [ml] (https://github.com/DavidAwad/vehicle-detection)
+SVM + HOG features pipeline that boxes every car in a dashcam frame.
+
+## advanced-lane-detection — 2017 [ml] (https://github.com/DavidAwad/advanced-lane-detection)
+Perspective-warp + polynomial fit that tracks curved lane lines under shadow and glare.
+
+## insightweets — 2016 [web] (https://github.com/DavidAwad/insightweets)
+Sentiment analysis dashboard for a Twitter user's timeline.
+
+## Archangel Raphael's Mission — 2016 [nonprofit] (http://armnewbrunswick.org)
+Site + ops backbone for the 501(c)(3) David co-founded — mobile showers, meals, and hygiene services for the homeless.
+
+## blocky — 2016 [web] (https://github.com/DavidAwad/blocky)
+Browser-based block-pushing puzzle game.
+
+## ironmyo — 2016 [embedded] (https://github.com/DavidAwad/ironmyo)
+Myo armband interface that lets you control Iron Man-style HUD elements with hand gestures.
+
+## Waves — 2016 [physics] (https://github.com/DavidAwad/Waves)
+Numerical simulation of the 2D wave equation, written for an undergrad PDE course.
+
+## kinectsentrygun — 2015 [embedded] (https://github.com/DavidAwad/kinectsentrygun)
+Kinect-driven motion-tracking sentry gun that follows a person around the room.
+
+## spaceshare — 2015 [web] (https://github.com/DavidAwad/spaceshare)
+Airbnb-style platform for sharing unused office space, built at a hackathon.
+
+## pebbledex — 2014 [embedded] (https://github.com/DavidAwad/pebbledex)
+Pokedex for the Pebble smartwatch — every Pokemon, on your wrist.
